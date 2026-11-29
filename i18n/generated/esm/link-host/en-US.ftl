@@ -6,9 +6,11 @@ m6c696e6b2e657874726f2e736f6c7062636f70656e736f757263657468697370616765636f6c6c6
 
 m6c696e6b2e657874726f2e746869736c696e6b77616b65737570657874726f6d6f62696c65746f73796e63 = this link wakes up extro-mobile to sync a file you shared.
 
-m6c696e6b2e6761726d696e2e626f6479 = voice audio goes from your watch through Garmin Connect on your android phone to the solstone app, and from there into your journal. install the solstone app for android, then open this link again from your watch.
+m6c696e6b2e6761726d696e2e626f6479 = voice audio from your watch moves to the solstone app on your phone, and from there into your journal. install the solstone app, then open this link again from your watch.
 
 m6c696e6b2e6761726d696e2e637461 = get the solstone app for android
+
+m6c696e6b2e6761726d696e2e6374612e6970686f6e65 = get the solstone app for iphone
 
 m6c696e6b2e6761726d696e2e68656164696e67 = connect your Garmin watch.
 

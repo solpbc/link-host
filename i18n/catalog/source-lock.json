@@ -131,7 +131,7 @@
     },
     {
       "id": "link.garmin.body",
-      "source": "87f20cf0336dea260bf21f23c4e5b546036c5a750ca7147f06bbed6b8e3c11ad",
+      "source": "2df547ecae21603c1551de0fb3b7e633c349be5f896bee04953bfb188cb07a85",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": []
@@ -139,6 +139,13 @@
     {
       "id": "link.garmin.cta",
       "source": "7e98ba008ccc7d0453abcaf8ec9f09889fe12a97faaddd2b7f7f7e09da26f8de",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "link.garmin.cta.iphone",
+      "source": "892f4f6703e0229e0226bcb3b1c9b36229fd79f94b6df12ec8a8509fa3b3a608",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": []

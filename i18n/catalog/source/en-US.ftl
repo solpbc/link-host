@@ -65,5 +65,6 @@ link.journal.attribution = Apple and the Apple logo are trademarks of Apple Inc.
 
 link.garmin.title = connect your Garmin watch · { $host }
 link.garmin.heading = connect your Garmin watch.
-link.garmin.body = voice audio goes from your watch through Garmin Connect on your android phone to the solstone app, and from there into your journal. install the solstone app for android, then open this link again from your watch.
+link.garmin.body = voice audio from your watch moves to the solstone app on your phone, and from there into your journal. install the solstone app, then open this link again from your watch.
 link.garmin.cta = get the solstone app for android
+link.garmin.cta.iphone = get the solstone app for iphone

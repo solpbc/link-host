@@ -1,0 +1,16 @@
+{
+  "description": "Primary iPhone install button label on the Garmin watch fallback page.",
+  "context": "Links to the solstone iPhone app listing on the App Store.",
+  "surfaces": [
+    "link-host"
+  ],
+  "bundles": [
+    "link-host"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 48,
+  "source_revision": "892f4f6703e0229e0226bcb3b1c9b36229fd79f94b6df12ec8a8509fa3b3a608",
+  "risk": "routine",
+  "auto_merge": true
+}

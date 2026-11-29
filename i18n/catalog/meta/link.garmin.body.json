@@ -1,6 +1,6 @@
 {
   "description": "Body copy for the Garmin watch companion fallback page.",
-  "context": "Explains the local Garmin Connect hop and directs the owner to install the solstone Android app and reopen the link from the watch.",
+  "context": "Explains that watch audio moves to the solstone app on the owner's phone and into their journal, and directs the owner to install the solstone app and reopen the link from the watch.",
   "surfaces": [
     "link-host"
   ],
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 280,
-  "source_revision": "87f20cf0336dea260bf21f23c4e5b546036c5a750ca7147f06bbed6b8e3c11ad",
+  "source_revision": "2df547ecae21603c1551de0fb3b7e633c349be5f896bee04953bfb188cb07a85",
   "risk": "routine",
   "auto_merge": true
 }

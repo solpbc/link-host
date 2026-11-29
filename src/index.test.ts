@@ -85,7 +85,7 @@ describe("link-host Worker", () => {
 		expect(res.headers.get("Cache-Control")).toBe("public, max-age=3600");
 		expect(solstoneMacAppId).toBe("7QCG8V4M6H.app.solstone.observer");
 		expect(body.applinks.details).toEqual([
-			{ appIDs: [solstoneAppId], components: [{ "/": "/p" }, { "/": "/j" }] },
+			{ appIDs: [solstoneAppId], components: [{ "/": "/p" }, { "/": "/j" }, { "/": "/garmin" }] },
 			{ appIDs: [solstoneMacAppId], components: [{ "/": "/j" }] },
 		]);
 		expect(body.webcredentials?.apps).toEqual([solstoneAppId]);
@@ -119,16 +119,31 @@ describe("link-host Worker", () => {
 	});
 
 	it("serves the static Garmin companion fallback only on go.solstone.app", async () => {
-		const res = await get("https://go.solstone.app/garmin");
-		expect(res.status).toBe(200);
-		expect(res.headers.get("Content-Type")).toBe("text/html; charset=utf-8");
-		expect(res.headers.get("Content-Security-Policy")).toBe(HTML_CSP);
-		expect(res.headers.get("Set-Cookie")).toBeNull();
-		const html = await res.text();
-		expect(html).toContain(
+		const iosRes = await get("https://go.solstone.app/garmin", {
+			headers: {
+				"User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 19_0 like Mac OS X)",
+			},
+		});
+		expect(iosRes.status).toBe(200);
+		expect(iosRes.headers.get("Content-Type")).toBe("text/html; charset=utf-8");
+		expect(iosRes.headers.get("Content-Security-Policy")).toBe(HTML_CSP);
+		expect(iosRes.headers.get("Set-Cookie")).toBeNull();
+		expect(iosRes.headers.get("Vary")).toBe("User-Agent");
+		const iosHtml = await iosRes.text();
+		expect(iosHtml).toContain("https://apps.apple.com/app/id6776850664");
+		expect(iosHtml).toContain(
 			"https://play.google.com/store/apps/details?id=app.solstone.observer.phone",
 		);
-		expect(html).not.toContain("<script");
+		expect(iosHtml.indexOf("cta-ios")).toBeLessThan(iosHtml.indexOf("cta-android"));
+		expect(iosHtml).not.toContain("<script");
+
+		const androidHtml = await (
+			await get("https://go.solstone.app/garmin", {
+				headers: { "User-Agent": "Mozilla/5.0 (Linux; Android 15) Mobile" },
+			})
+		).text();
+		expect(androidHtml.indexOf("cta-android")).toBeLessThan(androidHtml.indexOf("cta-ios"));
+
 		expect((await get("https://link.solpbc.org/garmin")).status).toBe(404);
 		expect((await get("https://go.solstone.app/garmin", { method: "POST" })).status).toBe(405);
 	});

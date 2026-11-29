@@ -71,13 +71,21 @@ export function renderLanding(userAgent: string, locale: string = SOURCE_LOCALE)
 	);
 }
 
-export function renderGarmin(locale: string = SOURCE_LOCALE): string {
+export function renderGarmin(userAgent = "", locale: string = SOURCE_LOCALE): string {
+	const platform = detectPlatform(userAgent);
+	const iosFirst = platform !== "android";
+	const iosButton = `<a class="cta cta-ios" href="${IOS_STORE_URL}">${t("link.garmin.cta.iphone", locale)}</a>`;
+	const androidButton = `<a class="cta cta-android" href="${ANDROID_STORE_URL}">${t("link.garmin.cta", locale)}</a>`;
+	const buttons = iosFirst
+		? `${iosButton}\n\t\t\t${androidButton}`
+		: `${androidButton}\n\t\t\t${iosButton}`;
+
 	return page(
 		t("link.garmin.title", locale),
 		`<h1>${t("link.garmin.heading", locale)}</h1>
 		<p class="sub">${t("link.garmin.body", locale)}</p>
 		<div class="ctas">
-			<a class="cta cta-android" href="${ANDROID_STORE_URL}">${t("link.garmin.cta", locale)}</a>
+			${buttons}
 		</div>`,
 		locale,
 	);

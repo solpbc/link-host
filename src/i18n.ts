@@ -69,6 +69,7 @@ export const MESSAGE_IDS = [
 	"link.garmin.heading",
 	"link.garmin.body",
 	"link.garmin.cta",
+	"link.garmin.cta.iphone",
 
 	"link.extro.openextrolinksolpbcorg",
 	"link.extro.openextroonyourphone",

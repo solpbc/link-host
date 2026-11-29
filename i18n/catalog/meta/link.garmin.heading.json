@@ -1,6 +1,6 @@
 {
   "description": "Heading for the Garmin watch companion fallback page.",
-  "context": "Shown when a Garmin watch owner taps the companion setup link on a phone without the solstone Android app installed.",
+  "context": "Shown when a Garmin watch owner taps the companion setup link on a phone without the solstone app installed.",
   "surfaces": [
     "link-host"
   ],

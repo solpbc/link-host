@@ -52,6 +52,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "link.garmin.cta.iphone": {
+    resourceKey: "m6c696e6b2e6761726d696e2e6374612e6970686f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "link.garmin.heading": {
     resourceKey: "m6c696e6b2e6761726d696e2e68656164696e67",
     formatIntent: "text",

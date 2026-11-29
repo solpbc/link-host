@@ -8,8 +8,8 @@
 // the private product spec for this host.
 //
 // Bundle IDs on sol pbc's Apple Developer Program team (`7QCG8V4M6H`):
-// - `app.solstone.swift` (iOS/iPadOS): claims `/p` and `/j` plus webcredentials.
-// - `app.solstone.observer` (macOS): claims `/j` only, keeping `/p` and
+// - `app.solstone.swift` (iOS/iPadOS): claims `/p`, `/j`, and `/garmin` plus webcredentials.
+// - `app.solstone.observer` (macOS): claims `/j` only, keeping `/p`, `/garmin`, and
 //   webcredentials on `app.solstone.swift`.
 // - `org.solpbc.extro` (served on link.solpbc.org): claims `/x/sync` only.
 // Additional sol pbc apps add their own blocks to the relevant host's
@@ -24,7 +24,7 @@ export const SOLSTONE_AASA = {
 		details: [
 			{
 				appIDs: [SOLSTONE_APP_ID],
-				components: [{ "/": "/p" }, { "/": "/j" }],
+				components: [{ "/": "/p" }, { "/": "/j" }, { "/": "/garmin" }],
 			},
 			{
 				appIDs: [SOLSTONE_MAC_APP_ID],

@@ -182,11 +182,14 @@ export default {
 			);
 		}
 
-		// Garmin watch companion setup fallback page. Only reached when Android
-		// did not open an installed solstone phone app via verified App Links.
+		// Garmin watch companion setup fallback page. Only reached when iOS / Android
+		// did not open an installed solstone phone app via Universal / App Links.
 		if (url.pathname === "/garmin") {
 			if (kind !== "solstone") return notFound(locale);
-			return htmlResponse(renderGarmin(locale), 200, varyLocale ? { Vary: "Accept-Language" } : {});
+			const ua = request.headers.get("User-Agent") ?? "";
+			return htmlResponse(renderGarmin(ua, locale), 200, {
+				Vary: varyLocale ? "User-Agent, Accept-Language" : "User-Agent",
+			});
 		}
 
 		// The desktop landing page's one script (see `DESKTOP_SCRIPT`).
