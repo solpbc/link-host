@@ -6,6 +6,16 @@ link.extro.solpbcopensourcethispagecollectsnothing = sol pbc · quelloffen · ke
 
 link.extro.thislinkwakesupextromobiletosync = dieser Link öffnet extro-mobile, um deine geteilte Datei zu synchronisieren.
 
+link.garmin.body = die Sprachaufnahmen von deiner Uhr gelangen in die solstone-App auf deinem Telefon und von dort in dein Journal. installiere die solstone-App und öffne diesen Link dann noch einmal auf deiner Uhr.
+
+link.garmin.cta = solstone-App für Android laden
+
+link.garmin.cta.iphone = solstone-App fürs iPhone laden
+
+link.garmin.heading = Garmin-Uhr verbinden.
+
+link.garmin.title = Garmin-Uhr verbinden · { $host }
+
 link.host.operatedbysolpbc = von sol pbc betrieben.
 
 link.host.thisissolpbcsuniversalapphandoff = Links an dieser Adresse öffnen sich in den Apps von sol pbc. Der Inhalt eines Links steht nach dem # in der Adresse. Dieser Teil erreicht den Server nie. quelloffen unter { $repo }.
@@ -17,6 +27,8 @@ link.http.notfound = nicht gefunden
 link.journal.applebadge = Laden im App Store
 
 link.journal.attribution = Apple und das Apple-Logo sind Marken von Apple Inc. App Store ist eine Dienstleistungsmarke von Apple Inc. Google Play und das Google-Play-Logo sind Marken von Google LLC.
+
+link.journal.autoopen = beim nächsten Mal in diesem Browser automatisch öffnen
 
 link.journal.body = öffne diesen Ort in deinem Journal mit der solstone-App.
 
