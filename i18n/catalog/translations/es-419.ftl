@@ -14,44 +14,6 @@ link.http.methodnotallowed = método no permitido
 
 link.http.notfound = no encontrado
 
-link.journal.applebadge = Descargar en el App Store
-
-link.journal.attribution = Apple y el logotipo de Apple son marcas comerciales de Apple Inc. App Store es una marca de servicio de Apple Inc. Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.
-
-link.journal.body = abre este lugar en tu diario con la app de solstone.
-
-link.journal.copied = copiado
-
-link.journal.copyagain = copia el enlace completo de tu chat y ábrelo de nuevo.
-
-link.journal.copylink = copiar enlace
-
-link.journal.fallbackbody = copia el enlace completo de tu chat, pégalo en tu navegador habitual y vuelve a intentarlo.
-
-link.journal.fallbacktitle = ¿no se abrió la app?
-
-link.journal.footer = sol pbc · código abierto
-
-link.journal.googlebadge = Disponible en Google Play
-
-link.journal.installbody = instálala y vuelve a abrir este enlace.
-
-link.journal.installdesktop = obtener la app de solstone para tu computadora
-
-link.journal.installtitle = ¿necesitas la app de solstone?
-
-link.journal.invalid = enlace del diario no válido
-
-link.journal.missing = este enlace está incompleto
-
-link.journal.open = abrir en la app de solstone
-
-link.journal.panebody = el navegador integrado de Claude no puede abrir la app de solstone. copia este enlace y pégalo en tu navegador habitual.
-
-link.journal.pastehint = ahora pégalo en la barra de direcciones de tu navegador habitual.
-
-link.journal.title = abre tu diario
-
 link.pair.donthavethesolstoneapponthis = ¿todavía no tienes la app de solstone en esta computadora?
 
 link.pair.finishpairinggosolstoneapp = terminar la vinculación · { $host }
@@ -83,3 +45,53 @@ link.pair.thislinkworksonceandonlyfora = este enlace funciona una sola vez, solo
 link.pair.thispagesaddressisyourpairinglink = la dirección de esta página es tu enlace de vinculación. cópiala de la barra de direcciones, abre la app de solstone en esta computadora y pégala donde te la pida.
 
 link.pair.youopenedapairinglinkbutsolstonemobile = abriste un enlace de vinculación, pero la app de solstone todavía no está instalada. instálala para terminar.
+
+link.journal.title = abre tu diario
+
+link.journal.body = abre este lugar en tu diario con la app de solstone.
+
+link.journal.open = abrir en la app de solstone
+
+link.journal.autoopen = abrir automáticamente desde este navegador la próxima vez
+
+link.journal.fallbacktitle = ¿no se abrió la app?
+
+link.journal.fallbackbody = copia el enlace completo de tu chat, pégalo en tu navegador habitual y vuelve a intentarlo.
+
+link.journal.panebody = el navegador integrado de Claude no puede abrir la app de solstone. copia este enlace y pégalo en tu navegador habitual.
+
+link.journal.copylink = copiar enlace
+
+link.journal.copied = copiado
+
+link.journal.pastehint = ahora pégalo en la barra de direcciones de tu navegador habitual.
+
+link.journal.installtitle = ¿necesitas la app de solstone?
+
+link.journal.installbody = instálala y vuelve a abrir este enlace.
+
+link.journal.installdesktop = obtener la app de solstone para tu computadora
+
+link.journal.missing = este enlace está incompleto
+
+link.journal.invalid = enlace del diario no válido
+
+link.journal.copyagain = copia el enlace completo de tu chat y ábrelo de nuevo.
+
+link.journal.footer = sol pbc · código abierto
+
+link.journal.applebadge = Descargar en el App Store
+
+link.journal.googlebadge = Disponible en Google Play
+
+link.journal.attribution = Apple y el logotipo de Apple son marcas comerciales de Apple Inc. App Store es una marca de servicio de Apple Inc. Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.
+
+link.garmin.title = conecta tu reloj Garmin · { $host }
+
+link.garmin.heading = conecta tu reloj Garmin.
+
+link.garmin.body = el audio de voz de tu reloj pasa a la app de solstone en tu teléfono y, de ahí, a tu diario. instala la app de solstone y vuelve a abrir este enlace desde tu reloj.
+
+link.garmin.cta = obtener la app de solstone para android
+
+link.garmin.cta.iphone = obtener la app de solstone para iphone
