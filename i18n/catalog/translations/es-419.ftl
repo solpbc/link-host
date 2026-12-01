@@ -22,11 +22,11 @@ link.journal.body = abre este lugar en tu diario con la app de solstone.
 
 link.journal.copied = copiado
 
-link.journal.copyagain = copia el enlace completo desde tu chat y ábrelo de nuevo.
+link.journal.copyagain = copia el enlace completo de tu chat y ábrelo de nuevo.
 
 link.journal.copylink = copiar enlace
 
-link.journal.fallbackbody = copia el enlace completo desde tu chat en tu navegador habitual y vuelve a intentarlo.
+link.journal.fallbackbody = copia el enlace completo de tu chat, pégalo en tu navegador habitual y vuelve a intentarlo.
 
 link.journal.fallbacktitle = ¿no se abrió la app?
 
@@ -40,7 +40,7 @@ link.journal.installdesktop = obtener la app de solstone para tu computadora
 
 link.journal.installtitle = ¿necesitas la app de solstone?
 
-link.journal.invalid = este enlace del diario no es válido
+link.journal.invalid = enlace del diario no válido
 
 link.journal.missing = este enlace está incompleto
 
@@ -70,7 +70,7 @@ link.pair.orpasteitinyourself = o pégalo tú:
 
 link.pair.pairadevicegosolstoneapp = vincular un dispositivo · { $host }
 
-link.pair.pairingaphoneinstead = ¿vincular un teléfono en su lugar?
+link.pair.pairingaphoneinstead = ¿vas a vincular un teléfono?
 
 link.pair.pairthiscomputerwithyourjournal = vincula esta computadora con tu diario.
 
@@ -78,7 +78,7 @@ link.pair.solpbcopensourcethispagecollectsnothing = sol pbc · código abierto �
 
 link.pair.solstoneappinstall = solstone.app/install
 
-link.pair.thislinkworksonceandonlyfora = este enlace funciona una sola vez, y solo durante unos minutos después de que tu diario lo muestra.
+link.pair.thislinkworksonceandonlyfora = este enlace funciona una sola vez, solo por unos minutos desde que tu diario lo muestra.
 
 link.pair.thispagesaddressisyourpairinglink = la dirección de esta página es tu enlace de vinculación. cópiala de la barra de direcciones, abre la app de solstone en esta computadora y pégala donde te la pida.
 
