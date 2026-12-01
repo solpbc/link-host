@@ -1,14 +1,14 @@
 link.extro.openextrolinksolpbcorg = extro öffnen - link.solpbc.org
 
-link.extro.openextroonyourphone = extro auf deinem Telefon öffnen
+link.extro.openextroonyourphone = öffne extro auf deinem Handy
 
 link.extro.solpbcopensourcethispagecollectsnothing = sol pbc · quelloffen · keine Cookies, kein Tracking.
 
-link.extro.thislinkwakesupextromobiletosync = dieser Link weckt extro-mobile, um eine Datei abzugleichen, die du geteilt hast.
+link.extro.thislinkwakesupextromobiletosync = dieser Link öffnet extro-mobile, um deine geteilte Datei abzugleichen.
 
 link.host.operatedbysolpbc = von sol pbc betrieben.
 
-link.host.thisissolpbcsuniversalapphandoff = Links an dieser Adresse öffnen sich in den Apps von sol pbc. Was ein Link trägt, steht nach dem # in seiner Adresse, und dieser Teil erreicht diesen Server nie. quelloffen unter { $repo }.
+link.host.thisissolpbcsuniversalapphandoff = Links an dieser Adresse öffnen sich in den Apps von sol pbc. Der Inhalt eines Links steht nach dem # in der Adresse. Dieser Teil erreicht den Server nie. quelloffen unter { $repo }.
 
 link.http.methodnotallowed = Methode nicht erlaubt
 
@@ -26,7 +26,7 @@ link.journal.copyagain = kopiere den vollständigen Link aus deinem Chat und öf
 
 link.journal.copylink = Link kopieren
 
-link.journal.fallbackbody = kopiere den vollständigen Link aus deinem Chat in deinen üblichen Browser und versuch es noch einmal.
+link.journal.fallbackbody = kopiere den ganzen Link aus deinem Chat, füge ihn in deinen üblichen Browser ein und versuch es erneut.
 
 link.journal.fallbacktitle = App nicht geöffnet?
 
@@ -40,13 +40,13 @@ link.journal.installdesktop = solstone-App für deinen Computer holen
 
 link.journal.installtitle = brauchst du die solstone-App?
 
-link.journal.invalid = dieser Journal-Link ist nicht gültig
+link.journal.invalid = ungültiger Journal-Link
 
-link.journal.missing = dieser Link ist nicht vollständig
+link.journal.missing = Link unvollständig
 
 link.journal.open = in der solstone-App öffnen
 
-link.journal.panebody = Claudes eingebauter Browser kann die solstone-App nicht öffnen. Kopiere diesen Link und füge ihn dann in deinen üblichen Browser ein.
+link.journal.panebody = Claudes integrierter Browser kann die solstone-App nicht öffnen. Kopiere den Link und füge ihn in deinen üblichen Browser ein.
 
 link.journal.pastehint = füge ihn jetzt in die Adresszeile deines üblichen Browsers ein.
 
@@ -62,7 +62,7 @@ link.pair.getsolstoneforandroid = solstone für Android holen
 
 link.pair.getsolstoneforiphone = solstone für iPhone holen
 
-link.pair.onlinuxyoucanalsosaveitas = unter Linux kannst du den Link auch als { $filename } speichern und ausführen:
+link.pair.onlinuxyoucanalsosaveitas = unter Linux kannst du den Link auch als { $filename } speichern und dann diesen Befehl ausführen:
 
 link.pair.openinthesolstoneapp = in der solstone-App öffnen
 
@@ -78,8 +78,8 @@ link.pair.solpbcopensourcethispagecollectsnothing = sol pbc · quelloffen · kei
 
 link.pair.solstoneappinstall = solstone.app/install
 
-link.pair.thislinkworksonceandonlyfora = dieser Link funktioniert einmal und nur ein paar Minuten lang, nachdem dein Journal ihn anzeigt.
+link.pair.thislinkworksonceandonlyfora = dieser Link funktioniert nur einmal und nur wenige Minuten, nachdem dein Journal ihn angezeigt hat.
 
-link.pair.thispagesaddressisyourpairinglink = die Adresse dieser Seite ist dein Kopplungslink. Kopiere sie aus der Adresszeile, öffne die solstone-App auf diesem Computer und füge sie dort ein, wo danach gefragt wird.
+link.pair.thispagesaddressisyourpairinglink = die Adresse dieser Seite ist dein Kopplungslink. Kopiere sie aus der Adresszeile, öffne die solstone-App auf diesem Computer und füge sie ein, wenn die App danach fragt.
 
 link.pair.youopenedapairinglinkbutsolstonemobile = du hast einen Kopplungslink geöffnet, aber die solstone-App ist noch nicht installiert. Installiere sie, um abzuschließen.
