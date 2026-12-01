@@ -34,7 +34,7 @@ link.journal.body = ဂျာနယ်ထဲက ဒီနေရာကို sols
 
 link.journal.copied = ကူးယူပြီး
 
-link.journal.copyagain = ချတ်ထဲက လင့်ခ်အပြည့်အစုံကို ကူးယူပြီး ပြန်ဖွင့်ပါ။
+link.journal.copyagain = စကားပြောခန်းမှ လင့်ခ်အပြည့်အစုံကို ကူးယူပြီး ပြန်ဖွင့်ပါ။
 
 link.journal.copylink = လင့်ခ် ကူးယူ
 
