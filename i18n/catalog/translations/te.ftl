@@ -14,44 +14,6 @@ link.http.methodnotallowed = ఈ HTTP మెథడ్‌కు అనుమత�
 
 link.http.notfound = దొరకలేదు
 
-link.journal.applebadge = App Store‌లో డౌన్‌లోడ్ చేయండి
-
-link.journal.attribution = Apple మరియు Apple లోగో Apple Inc. యొక్క ట్రేడ్‌మార్క్‌లు. App Store అనేది Apple Inc. యొక్క సర్వీస్ మార్క్. Google Play మరియు Google Play లోగో Google LLC యొక్క ట్రేడ్‌మార్క్‌లు.
-
-link.journal.body = solstone యాప్‌తో ఈ ప్రదేశాన్ని మీ జర్నల్‌లో తెరవండి.
-
-link.journal.copied = కాపీ అయింది
-
-link.journal.copyagain = మీ చాట్ నుండి పూర్తి లింక్ కాపీ చేసి మళ్ళీ తెరవండి.
-
-link.journal.copylink = లింక్ కాపీ చేయండి
-
-link.journal.fallbackbody = మీ చాట్ నుంచి పూర్తి లింక్‌ను కాపీ చేసి, మీరు సాధారణంగా వాడే బ్రౌజర్‌లో పేస్ట్ చేసి మళ్ళీ ప్రయత్నించండి.
-
-link.journal.fallbacktitle = యాప్ తెరుచుకోలేదా?
-
-link.journal.footer = sol pbc · ఓపెన్ సోర్స్
-
-link.journal.googlebadge = Google Play నుండి పొందండి
-
-link.journal.installbody = ఇన్‌స్టాల్ చేసి, ఈ లింక్‌ను మళ్ళీ తెరవండి.
-
-link.journal.installdesktop = మీ కంప్యూటర్‌కు solstone యాప్‌ను డౌన్‌లోడ్ చేయండి
-
-link.journal.installtitle = solstone యాప్ కావాలా?
-
-link.journal.invalid = ఈ జర్నల్ లింక్ చెల్లదు
-
-link.journal.missing = ఈ లింక్ పూర్తి కాలేదు
-
-link.journal.open = solstone యాప్‌లో తెరవండి
-
-link.journal.panebody = Claude‌లోని బ్రౌజర్ solstone యాప్‌ను తెరవలేదు. ఈ లింక్‌ను కాపీ చేసి, మీరు సాధారణంగా వాడే బ్రౌజర్‌లో పేస్ట్ చేయండి.
-
-link.journal.pastehint = ఇప్పుడు మీరు సాధారణంగా వాడే బ్రౌజర్ చిరునామా పట్టీలో దాన్ని పేస్ట్ చేయండి.
-
-link.journal.title = మీ జర్నల్‌ను తెరవండి
-
 link.pair.donthavethesolstoneapponthis = ఈ కంప్యూటర్‌లో solstone యాప్ ఇంకా లేదా?
 
 link.pair.finishpairinggosolstoneapp = పెయిరింగ్ పూర్తి చేయండి · { $host }
@@ -83,3 +45,53 @@ link.pair.thislinkworksonceandonlyfora = ఈ లింక్ ఒకసారి 
 link.pair.thispagesaddressisyourpairinglink = ఈ పేజీ చిరునామానే మీ పెయిరింగ్ లింక్. చిరునామా పట్టీ నుంచి దాన్ని కాపీ చేసి, ఈ కంప్యూటర్‌లో solstone యాప్‌ను తెరవండి. యాప్ అడిగిన చోట లింక్‌ను పేస్ట్ చేయండి.
 
 link.pair.youopenedapairinglinkbutsolstonemobile = మీరు పెయిరింగ్ లింక్‌ను తెరిచారు, కానీ solstone యాప్ ఇంకా ఇన్‌స్టాల్ కాలేదు. పెయిరింగ్ పూర్తి చేయడానికి యాప్‌ను ఇన్‌స్టాల్ చేయండి.
+
+link.journal.title = మీ జర్నల్‌ను తెరవండి
+
+link.journal.body = solstone యాప్‌తో ఈ ప్రదేశాన్ని మీ జర్నల్‌లో తెరవండి.
+
+link.journal.open = solstone యాప్‌లో తెరవండి
+
+link.journal.autoopen = తర్వాత ఈ బ్రౌజర్ నుండి ఆటోమేటిక్‌గా తెరవండి
+
+link.journal.fallbacktitle = యాప్ తెరుచుకోలేదా?
+
+link.journal.fallbackbody = మీ చాట్ నుంచి పూర్తి లింక్‌ను కాపీ చేసి, మీరు సాధారణంగా వాడే బ్రౌజర్‌లో పేస్ట్ చేసి మళ్ళీ ప్రయత్నించండి.
+
+link.journal.panebody = Claude‌లోని బ్రౌజర్ solstone యాప్‌ను తెరవలేదు. ఈ లింక్‌ను కాపీ చేసి, మీరు సాధారణంగా వాడే బ్రౌజర్‌లో పేస్ట్ చేయండి.
+
+link.journal.copylink = లింక్ కాపీ చేయండి
+
+link.journal.copied = కాపీ అయింది
+
+link.journal.pastehint = ఇప్పుడు మీరు సాధారణంగా వాడే బ్రౌజర్ చిరునామా పట్టీలో దాన్ని పేస్ట్ చేయండి.
+
+link.journal.installtitle = solstone యాప్ కావాలా?
+
+link.journal.installbody = ఇన్‌స్టాల్ చేసి, ఈ లింక్‌ను మళ్ళీ తెరవండి.
+
+link.journal.installdesktop = మీ కంప్యూటర్‌కు solstone యాప్‌ను డౌన్‌లోడ్ చేయండి
+
+link.journal.missing = ఈ లింక్ పూర్తి కాలేదు
+
+link.journal.invalid = ఈ జర్నల్ లింక్ చెల్లదు
+
+link.journal.copyagain = మీ చాట్ నుండి పూర్తి లింక్ కాపీ చేసి మళ్ళీ తెరవండి.
+
+link.journal.footer = sol pbc · ఓపెన్ సోర్స్
+
+link.journal.applebadge = App Store‌లో డౌన్‌లోడ్ చేయండి
+
+link.journal.googlebadge = Google Play నుండి పొందండి
+
+link.journal.attribution = Apple మరియు Apple లోగో Apple Inc. యొక్క ట్రేడ్‌మార్క్‌లు. App Store అనేది Apple Inc. యొక్క సర్వీస్ మార్క్. Google Play మరియు Google Play లోగో Google LLC యొక్క ట్రేడ్‌మార్క్‌లు.
+
+link.garmin.title = మీ Garmin వాచ్‌ను కనెక్ట్ చేయండి · { $host }
+
+link.garmin.heading = మీ Garmin వాచ్‌ను కనెక్ట్ చేయండి.
+
+link.garmin.body = మీ వాచ్‌లోని గొంతు ఆడియో మీ ఫోన్‌లోని solstone యాప్‌కు, అక్కడి నుండి మీ జర్నల్‌కు చేరుతుంది. solstone యాప్‌ను ఇన్‌స్టాల్ చేసి, మీ వాచ్ నుండి ఈ లింక్‌ను మళ్ళీ తెరవండి.
+
+link.garmin.cta = android కోసం solstone యాప్‌ను పొందండి
+
+link.garmin.cta.iphone = iphone కోసం solstone యాప్‌ను పొందండి
