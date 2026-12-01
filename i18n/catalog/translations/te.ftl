@@ -22,7 +22,7 @@ link.journal.body = solstone యాప్‌తో ఈ ప్రదేశాన�
 
 link.journal.copied = కాపీ అయింది
 
-link.journal.copyagain = మీ చాట్ నుంచి పూర్తి లింక్‌ను కాపీ చేసి మళ్ళీ తెరవండి.
+link.journal.copyagain = మీ చాట్ నుండి పూర్తి లింక్ కాపీ చేసి మళ్ళీ తెరవండి.
 
 link.journal.copylink = లింక్ కాపీ చేయండి
 
