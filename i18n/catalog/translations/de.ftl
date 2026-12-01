@@ -4,7 +4,7 @@ link.extro.openextroonyourphone = öffne extro auf deinem Handy
 
 link.extro.solpbcopensourcethispagecollectsnothing = sol pbc · quelloffen · keine Cookies, kein Tracking.
 
-link.extro.thislinkwakesupextromobiletosync = dieser Link öffnet extro-mobile, um deine geteilte Datei abzugleichen.
+link.extro.thislinkwakesupextromobiletosync = dieser Link öffnet extro-mobile, um deine geteilte Datei zu synchronisieren.
 
 link.host.operatedbysolpbc = von sol pbc betrieben.
 
@@ -62,7 +62,7 @@ link.pair.getsolstoneforandroid = solstone für Android holen
 
 link.pair.getsolstoneforiphone = solstone für iPhone holen
 
-link.pair.onlinuxyoucanalsosaveitas = unter Linux kannst du den Link auch als { $filename } speichern und dann diesen Befehl ausführen:
+link.pair.onlinuxyoucanalsosaveitas = unter Linux kannst du den Link auch als { $filename } speichern und diesen Befehl ausführen:
 
 link.pair.openinthesolstoneapp = in der solstone-App öffnen
 
