@@ -54,9 +54,9 @@ link.journal.title = apri il tuo diario
 
 link.pair.donthavethesolstoneapponthis = non hai ancora l'app di solstone su questo computer?
 
-link.pair.finishpairinggosolstoneapp = finisci l'accoppiamento · { $host }
+link.pair.finishpairinggosolstoneapp = finisci l'abbinamento · { $host }
 
-link.pair.finishpairingyourphonewithyourjournal = finisci di accoppiare il tuo telefono al tuo diario.
+link.pair.finishpairingyourphonewithyourjournal = finisci di abbinare il tuo telefono al tuo diario.
 
 link.pair.getsolstoneforandroid = scarica solstone per android
 
@@ -68,11 +68,11 @@ link.pair.openinthesolstoneapp = apri nell'app di solstone
 
 link.pair.orpasteitinyourself = oppure incollalo tu:
 
-link.pair.pairadevicegosolstoneapp = accoppia un dispositivo · { $host }
+link.pair.pairadevicegosolstoneapp = abbina un dispositivo · { $host }
 
-link.pair.pairingaphoneinstead = vuoi accoppiare un telefono?
+link.pair.pairingaphoneinstead = vuoi abbinare un telefono?
 
-link.pair.pairthiscomputerwithyourjournal = accoppia questo computer al tuo diario.
+link.pair.pairthiscomputerwithyourjournal = abbina questo computer al tuo diario.
 
 link.pair.solpbcopensourcethispagecollectsnothing = sol pbc · open source · niente cookie, niente tracciamento.
 
@@ -80,6 +80,6 @@ link.pair.solstoneappinstall = solstone.app/install
 
 link.pair.thislinkworksonceandonlyfora = questo link funziona una volta sola, e solo per pochi minuti da quando il tuo diario lo mostra.
 
-link.pair.thispagesaddressisyourpairinglink = l'indirizzo di questa pagina è il tuo link di accoppiamento. copialo dalla barra degli indirizzi, apri l'app di solstone su questo computer e incollalo dove te lo chiede.
+link.pair.thispagesaddressisyourpairinglink = l'indirizzo di questa pagina è il tuo link di abbinamento. copialo dalla barra degli indirizzi, apri l'app di solstone su questo computer e incollalo dove te lo chiede.
 
-link.pair.youopenedapairinglinkbutsolstonemobile = hai aperto un link di accoppiamento, ma l'app di solstone non è ancora installata. installala per completare l'accoppiamento.
+link.pair.youopenedapairinglinkbutsolstonemobile = hai aperto un link di abbinamento, ma l'app di solstone non è ancora installata. installala per completare l'abbinamento.
