@@ -18,7 +18,7 @@ link.journal.applebadge = Scarica su App Store
 
 link.journal.attribution = Apple e il logo Apple sono marchi di Apple Inc. App Store è un marchio di servizio di Apple Inc. Google Play e il logo di Google Play sono marchi di Google LLC.
 
-link.journal.body = apri questo posto nel tuo diario con l'app di solstone.
+link.journal.body = apri questo luogo nel tuo diario con l'app di solstone.
 
 link.journal.copied = copiato
 
@@ -40,13 +40,13 @@ link.journal.installdesktop = scarica l'app di solstone per il tuo computer
 
 link.journal.installtitle = ti serve l'app di solstone?
 
-link.journal.invalid = questo link del diario non è valido
+link.journal.invalid = link del diario non valido
 
-link.journal.missing = questo link non è completo
+link.journal.missing = link incompleto
 
 link.journal.open = apri nell'app di solstone
 
-link.journal.panebody = Il browser integrato di Claude non può aprire l'app di solstone. copia questo link, poi incollalo nel browser che usi di solito.
+link.journal.panebody = Il browser integrato di Claude non può aprire l'app di solstone. copia il link e incollalo nel browser che usi di solito.
 
 link.journal.pastehint = ora incollalo nella barra degli indirizzi del browser che usi di solito.
 
@@ -62,7 +62,7 @@ link.pair.getsolstoneforandroid = scarica solstone per android
 
 link.pair.getsolstoneforiphone = scarica solstone per iphone
 
-link.pair.onlinuxyoucanalsosaveitas = su linux puoi anche salvare il link come { $filename } ed eseguirlo:
+link.pair.onlinuxyoucanalsosaveitas = su linux puoi anche salvare il link come { $filename } ed eseguire questo comando:
 
 link.pair.openinthesolstoneapp = apri nell'app di solstone
 
@@ -70,7 +70,7 @@ link.pair.orpasteitinyourself = oppure incollalo tu:
 
 link.pair.pairadevicegosolstoneapp = accoppia un dispositivo · { $host }
 
-link.pair.pairingaphoneinstead = invece accoppi il telefono?
+link.pair.pairingaphoneinstead = vuoi accoppiare un telefono?
 
 link.pair.pairthiscomputerwithyourjournal = accoppia questo computer al tuo diario.
 
@@ -78,8 +78,8 @@ link.pair.solpbcopensourcethispagecollectsnothing = sol pbc · open source · ni
 
 link.pair.solstoneappinstall = solstone.app/install
 
-link.pair.thislinkworksonceandonlyfora = questo link funziona una volta sola, e solo per pochi minuti dopo che il tuo diario lo mostra.
+link.pair.thislinkworksonceandonlyfora = questo link funziona una volta sola, e solo per pochi minuti da quando il tuo diario lo mostra.
 
 link.pair.thispagesaddressisyourpairinglink = l'indirizzo di questa pagina è il tuo link di accoppiamento. copialo dalla barra degli indirizzi, apri l'app di solstone su questo computer e incollalo dove te lo chiede.
 
-link.pair.youopenedapairinglinkbutsolstonemobile = hai aperto un link di accoppiamento, ma l'app di solstone non è ancora installata. installala per finire.
+link.pair.youopenedapairinglinkbutsolstonemobile = hai aperto un link di accoppiamento, ma l'app di solstone non è ancora installata. installala per completare l'accoppiamento.
