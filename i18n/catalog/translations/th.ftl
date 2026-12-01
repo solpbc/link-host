@@ -34,7 +34,7 @@ link.journal.body = เปิดตำแหน่งนี้ใน journal ข
 
 link.journal.copied = คัดลอกแล้ว
 
-link.journal.copyagain = คัดลอกลิงก์เต็มจากแชตแล้วเปิดอีกครั้ง
+link.journal.copyagain = คัดลอกลิงก์แบบเต็มจากแชตแล้วเปิดอีกครั้ง
 
 link.journal.copylink = คัดลอกลิงก์
 
