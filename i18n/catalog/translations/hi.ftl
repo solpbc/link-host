@@ -34,7 +34,7 @@ link.journal.body = यह जगह अपने जर्नल में sols
 
 link.journal.copied = कॉपी हो गया
 
-link.journal.copyagain = अपनी चैट से पूरा लिंक कॉपी करें और फिर खोलें।
+link.journal.copyagain = अपनी चैट से पूरा लिंक कॉपी करें और उसे फिर खोलें।
 
 link.journal.copylink = लिंक कॉपी करें
 
