@@ -20,7 +20,7 @@ link.host.operatedbysolpbc = exploité par sol pbc.
 
 link.host.thisissolpbcsuniversalapphandoff = les liens à cette adresse s’ouvrent dans les apps de sol pbc. le contenu du lien se trouve après le # dans l’adresse et cette partie ne parvient jamais à ce serveur. code source ouvert sur { $repo }.
 
-link.http.methodnotallowed = méthode interdite
+link.http.methodnotallowed = méthode non autorisée
 
 link.http.notfound = introuvable
 
@@ -40,7 +40,7 @@ link.journal.copylink = copier le lien
 
 link.journal.fallbackbody = copie le lien complet de ta conversation dans ton navigateur habituel, puis réessaie.
 
-link.journal.fallbacktitle = l’app ne s’ouvre pas ?
+link.journal.fallbacktitle = l’app ne s’est pas ouverte ?
 
 link.journal.footer = sol pbc · open source
 
