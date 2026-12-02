@@ -74,7 +74,7 @@ link.pair.getsolstoneforandroid = télécharger solstone pour android
 
 link.pair.getsolstoneforiphone = télécharger solstone pour iphone
 
-link.pair.onlinuxyoucanalsosaveitas = sur linux, tu peux aussi enregistrer le lien sous { $filename } et lancer la commande :
+link.pair.onlinuxyoucanalsosaveitas = sur linux, tu peux aussi enregistrer le lien sous le nom { $filename }, puis exécuter :
 
 link.pair.openinthesolstoneapp = ouvrir dans l’app solstone
 
