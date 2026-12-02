@@ -18,7 +18,7 @@ link.garmin.title = เชื่อมต่อนาฬิกา Garmin ขอ�
 
 link.host.operatedbysolpbc = ดำเนินการโดย sol pbc
 
-link.host.thisissolpbcsuniversalapphandoff = ลิงก์ที่อยู่นี้เปิดในแอปของ sol pbc ข้อมูลที่มากับลิงก์อยู่หลัง # ในที่อยู่ลิงก์ และส่วนนั้นจะไม่ถูกส่งมายังเซิร์ฟเวอร์นี้ ดูโอเพนซอร์สได้ที่ { $repo }
+link.host.thisissolpbcsuniversalapphandoff = ลิงก์ที่ใช้ที่อยู่นี้เปิดในแอปของ sol pbc ข้อมูลที่มากับลิงก์อยู่หลัง # ในที่อยู่ลิงก์ และส่วนนั้นจะไม่มาถึงเซิร์ฟเวอร์นี้ ดูโอเพนซอร์สได้ที่ { $repo }
 
 link.http.methodnotallowed = ไม่อนุญาตให้ใช้เมธอดนี้
 
@@ -38,7 +38,7 @@ link.journal.copyagain = คัดลอกลิงก์แบบเต็ม�
 
 link.journal.copylink = คัดลอกลิงก์
 
-link.journal.fallbackbody = คัดลอกลิงก์เต็มจากแชตไปวางในเบราว์เซอร์ที่คุณใช้ตามปกติ แล้วลองอีกครั้ง
+link.journal.fallbackbody = คัดลอกลิงก์แบบเต็มจากแชตไปวางในเบราว์เซอร์ที่คุณใช้ตามปกติ แล้วลองอีกครั้ง
 
 link.journal.fallbacktitle = แอปไม่เปิด?
 
