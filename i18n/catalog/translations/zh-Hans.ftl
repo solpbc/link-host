@@ -34,7 +34,7 @@ link.journal.body = 用 solstone 应用在你的 journal 里打开此处。
 
 link.journal.copied = 已复制
 
-link.journal.copyagain = 从聊天中复制完整链接，然后再次打开。
+link.journal.copyagain = 从你的聊天里复制完整链接，然后再次打开。
 
 link.journal.copylink = 复制链接
 
