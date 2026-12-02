@@ -6,13 +6,13 @@ link.extro.solpbcopensourcethispagecollectsnothing = sol pbc · ओपन सो
 
 link.extro.thislinkwakesupextromobiletosync = यह लिंक extro-mobile को चालू करता है ताकि आपकी साझा की गई फ़ाइल सिंक हो सके।
 
-link.garmin.body = आपकी घड़ी की आवाज़ आपके फ़ोन के solstone ऐप में जाती है और वहाँ से आपके जर्नल में। solstone ऐप इंस्टॉल करें, फिर अपनी घड़ी से यह लिंक दोबारा खोलें।
+link.garmin.body = आपकी घड़ी से वॉइस ऑडियो आपके फ़ोन के solstone ऐप में जाता है और वहाँ से आपके जर्नल में। solstone ऐप इंस्टॉल करें, फिर अपनी घड़ी से यह लिंक दोबारा खोलें।
 
 link.garmin.cta = Android के लिए solstone ऐप पाएँ
 
 link.garmin.cta.iphone = iPhone के लिए solstone ऐप पाएँ
 
-link.garmin.heading = अपनी Garmin घड़ी जोड़ें
+link.garmin.heading = अपनी Garmin घड़ी जोड़ें।
 
 link.garmin.title = अपनी Garmin घड़ी जोड़ें · { $host }
 
@@ -82,7 +82,7 @@ link.pair.orpasteitinyourself = या इसे ख़ुद पेस्ट �
 
 link.pair.pairadevicegosolstoneapp = डिवाइस की जोड़ी बनाएँ · { $host }
 
-link.pair.pairingaphoneinstead = इसके बजाय फ़ोन जोड़ना है?
+link.pair.pairingaphoneinstead = इसके बजाय फ़ोन की जोड़ी बनानी है?
 
 link.pair.pairthiscomputerwithyourjournal = इस कंप्यूटर की अपने जर्नल से जोड़ी बनाएँ।
 
