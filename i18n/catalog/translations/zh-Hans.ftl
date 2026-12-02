@@ -30,7 +30,7 @@ link.journal.attribution = Apple 和 Apple 标志是 Apple Inc. 的商标。App 
 
 link.journal.autoopen = 下次从该浏览器自动打开
 
-link.journal.body = 用 solstone 应用在你的 journal 里打开此处。
+link.journal.body = 用 solstone 应用打开你的 journal 中对应的位置。
 
 link.journal.copied = 已复制
 
@@ -68,7 +68,7 @@ link.pair.donthavethesolstoneapponthis = 这台电脑上还没有 solstone 应�
 
 link.pair.finishpairinggosolstoneapp = 完成配对 · { $host }
 
-link.pair.finishpairingyourphonewithyourjournal = 完成手机与你的 journal 的配对。
+link.pair.finishpairingyourphonewithyourjournal = 完成手机和你的 journal 之间的配对。
 
 link.pair.getsolstoneforandroid = 获取 android 版 solstone
 
@@ -92,6 +92,6 @@ link.pair.solstoneappinstall = solstone.app/install
 
 link.pair.thislinkworksonceandonlyfora = 此链接只能使用一次，而且只在你的 journal 显示它之后的几分钟内有效。
 
-link.pair.thispagesaddressisyourpairinglink = 此页面的地址就是你的配对链接。从地址栏复制它，在这台电脑上打开 solstone 应用，然后粘贴到要求填写的位置。
+link.pair.thispagesaddressisyourpairinglink = 此页面的地址就是你的配对链接。先从地址栏复制链接，再在这台电脑上打开 solstone 应用，等应用要求输入配对链接时粘贴。
 
 link.pair.youopenedapairinglinkbutsolstonemobile = 你打开了一个配对链接，但还没有安装 solstone 应用。安装后即可完成。
