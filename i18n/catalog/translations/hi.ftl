@@ -78,7 +78,7 @@ link.pair.onlinuxyoucanalsosaveitas = Linux पर एक और तरीका
 
 link.pair.openinthesolstoneapp = solstone ऐप में खोलें
 
-link.pair.orpasteitinyourself = या इसे ख़ुद पेस्ट करें:
+link.pair.orpasteitinyourself = या इसे खुद पेस्ट करें:
 
 link.pair.pairadevicegosolstoneapp = डिवाइस की जोड़ी बनाएँ · { $host }
 
