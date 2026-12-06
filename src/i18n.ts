@@ -7,6 +7,29 @@ import { CATALOGS } from "../i18n/generated/esm/link-host/catalogs.mjs";
 export const SOURCE_LOCALE = "en-US";
 export const PACKAGED_LOCALES: readonly string[] = Object.keys(CATALOGS);
 
+function matchPackagedLocale(rawTag: string, packaged: readonly string[]): string | undefined {
+	const normalized = rawTag.trim().replaceAll("_", "-").toLowerCase();
+	if (!normalized) return undefined;
+	const exact = packaged.find((loc) => loc.toLowerCase() === normalized);
+	if (exact) return exact;
+	const parts = normalized.split("-");
+	const primary = parts[0];
+	if (primary === "zh") {
+		const sub = parts[1];
+		if (sub === undefined || sub === "hans" || sub === "cn" || sub === "sg" || sub === "my") {
+			return (
+				packaged.find((loc) => loc.toLowerCase() === "zh-hans") ??
+				packaged.find((loc) => loc.toLowerCase() === "zh")
+			);
+		}
+		if (sub === "hant" || sub === "tw" || sub === "hk" || sub === "mo") {
+			return packaged.find((loc) => loc.toLowerCase() === "zh-hant");
+		}
+		return undefined;
+	}
+	return packaged.find((loc) => loc.toLowerCase().split("-")[0] === primary);
+}
+
 export function resolveLocale(
 	acceptLanguage: string | null | undefined,
 	packaged: readonly string[] = PACKAGED_LOCALES,
@@ -30,11 +53,8 @@ export function resolveLocale(
 		.sort((a, b) => b.q - a.q || a.index - b.index);
 
 	for (const { tag } of entries) {
-		const exact = packaged.find((loc) => loc.toLowerCase() === tag);
-		if (exact) return exact;
-		const primary = tag.split("-")[0];
-		const byPrimary = packaged.find((loc) => loc.toLowerCase().split("-")[0] === primary);
-		if (byPrimary) return byPrimary;
+		const matched = matchPackagedLocale(tag, packaged);
+		if (matched) return matched;
 	}
 	return SOURCE_LOCALE;
 }
