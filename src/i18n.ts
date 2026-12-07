@@ -7,27 +7,108 @@ import { CATALOGS } from "../i18n/generated/esm/link-host/catalogs.mjs";
 export const SOURCE_LOCALE = "en-US";
 export const PACKAGED_LOCALES: readonly string[] = Object.keys(CATALOGS);
 
-function matchPackagedLocale(rawTag: string, packaged: readonly string[]): string | undefined {
-	const normalized = rawTag.trim().replaceAll("_", "-").toLowerCase();
-	if (!normalized) return undefined;
-	const exact = packaged.find((loc) => loc.toLowerCase() === normalized);
-	if (exact) return exact;
-	const parts = normalized.split("-");
-	const primary = parts[0];
-	if (primary === "zh") {
-		const sub = parts[1];
-		if (sub === undefined || sub === "hans" || sub === "cn" || sub === "sg" || sub === "my") {
-			return (
-				packaged.find((loc) => loc.toLowerCase() === "zh-hans") ??
-				packaged.find((loc) => loc.toLowerCase() === "zh")
-			);
-		}
-		if (sub === "hant" || sub === "tw" || sub === "hk" || sub === "mo") {
-			return packaged.find((loc) => loc.toLowerCase() === "zh-hant");
-		}
-		return undefined;
+const ES_419_REGIONS = new Set([
+	"AR",
+	"BO",
+	"BR",
+	"BZ",
+	"CL",
+	"CO",
+	"CR",
+	"CU",
+	"DO",
+	"EC",
+	"GT",
+	"HN",
+	"MX",
+	"NI",
+	"PA",
+	"PE",
+	"PR",
+	"PY",
+	"SV",
+	"US",
+	"UY",
+	"VE",
+]);
+const SIBLING_LOCALES: Readonly<Record<string, string>> = {
+	es: "es-419",
+	"es-es": "es-419",
+};
+const Q_VALUE_RE = /^(?:0(?:\.\d{0,3})?|1(?:\.0{0,3})?)$/;
+
+function parseLocale(rawTag: string): Intl.Locale | null {
+	const normalized = rawTag.trim().replaceAll("_", "-");
+	if (!normalized || normalized === "*") return null;
+	try {
+		return new Intl.Locale(normalized);
+	} catch {
+		return null;
 	}
-	return packaged.find((loc) => loc.toLowerCase().split("-")[0] === primary);
+}
+
+function matchPackagedLocale(
+	loc: Intl.Locale,
+	packaged: readonly string[],
+	blockBareZh: boolean,
+): { matched: string | undefined; blockBareZh: boolean } {
+	const find = (candidate: string) =>
+		packaged.find((item) => item.toLowerCase() === candidate.toLowerCase());
+	const exact = find(loc.baseName);
+	if (exact) return { matched: exact, blockBareZh };
+	const lang = loc.language;
+	if (lang === "zh" && !loc.script && !loc.region && blockBareZh) {
+		return { matched: undefined, blockBareZh: true };
+	}
+	const max = loc.maximize();
+	if (lang === "zh") {
+		if (max.script === "Hans") {
+			return { matched: find("zh-Hans") ?? find("zh"), blockBareZh };
+		}
+		if (max.script === "Hant") {
+			const hant = find("zh-Hant");
+			return hant ? { matched: hant, blockBareZh } : { matched: undefined, blockBareZh: true };
+		}
+		return { matched: undefined, blockBareZh: true };
+	}
+	if (loc.script && loc.region) {
+		const matched = find(`${lang}-${loc.script}-${loc.region}`);
+		if (matched) return { matched, blockBareZh };
+	}
+	if (loc.region) {
+		const matched = find(`${lang}-${loc.region}`);
+		if (matched) return { matched, blockBareZh };
+	}
+	if (lang === "es" && max.script === "Latn" && loc.region && ES_419_REGIONS.has(loc.region)) {
+		const matched = find("es-419");
+		if (matched) return { matched, blockBareZh };
+	}
+	if (loc.script) {
+		const matched = find(`${lang}-${loc.script}`);
+		if (matched) return { matched, blockBareZh };
+	}
+	if (lang === "en" && max.script === "Latn") {
+		const matched = find(SOURCE_LOCALE) ?? find("en");
+		if (matched) return { matched, blockBareZh };
+	}
+	const bare = packaged.find((item) => {
+		const parsed = parseLocale(item);
+		return (
+			parsed !== null &&
+			parsed.language === lang &&
+			!parsed.region &&
+			parsed.maximize().script === max.script
+		);
+	});
+	if (bare) return { matched: bare, blockBareZh };
+	if (!loc.script || loc.script === "Latn") {
+		const sibling = SIBLING_LOCALES[loc.baseName.toLowerCase()];
+		if (sibling) {
+			const matched = find(sibling);
+			if (matched) return { matched, blockBareZh };
+		}
+	}
+	return { matched: undefined, blockBareZh };
 }
 
 export function resolveLocale(
@@ -40,21 +121,30 @@ export function resolveLocale(
 		.map((part, index) => {
 			const [rawTag, ...params] = part.trim().split(";");
 			let q = 1;
+			let valid = true;
 			for (const param of params) {
-				const trimmed = param.trim();
+				const trimmed = param.trim().toLowerCase();
 				if (trimmed.startsWith("q=")) {
-					const parsed = Number.parseFloat(trimmed.slice(2));
-					if (Number.isFinite(parsed)) q = parsed;
+					const rawQ = trimmed.slice(2);
+					if (!Q_VALUE_RE.test(rawQ)) {
+						valid = false;
+						break;
+					}
+					q = Number(rawQ);
 				}
 			}
-			return { tag: rawTag.trim().toLowerCase(), q, index };
+			return { tag: rawTag.trim(), q, valid, index };
 		})
-		.filter((entry) => entry.tag.length > 0 && entry.q > 0)
+		.filter((entry) => entry.valid && entry.tag.length > 0 && entry.tag !== "*" && entry.q > 0)
 		.sort((a, b) => b.q - a.q || a.index - b.index);
 
+	let blockBareZh = false;
 	for (const { tag } of entries) {
-		const matched = matchPackagedLocale(tag, packaged);
-		if (matched) return matched;
+		const loc = parseLocale(tag);
+		if (!loc) continue;
+		const result = matchPackagedLocale(loc, packaged, blockBareZh);
+		blockBareZh = result.blockBareZh;
+		if (result.matched) return result.matched;
 	}
 	return SOURCE_LOCALE;
 }

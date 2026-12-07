@@ -39,6 +39,18 @@ describe("resolveLocale", () => {
 		}
 		expect(resolveLocale("zh-TW, fr;q=0.8", ALL_TEN)).toBe("fr");
 		expect(resolveLocale("zh-TW", [...ALL_TEN, "zh-Hant"])).toBe("zh-Hant");
+		expect(resolveLocale("zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7", ALL_TEN)).toBe("en-US");
+		expect(resolveLocale("zh-HK,zh-TW;q=0.9,zh;q=0.8,en;q=0.7", ALL_TEN)).toBe("en-US");
+		expect(resolveLocale("zh-MO,zh;q=0.9", ALL_TEN)).toBe("en-US");
+		expect(resolveLocale("zh-Hant,zh;q=0.9,de;q=0.8", ALL_TEN)).toBe("de");
+		expect(resolveLocale("zh-Hant-CN,zh;q=0.9,fr;q=0.8", ALL_TEN)).toBe("fr");
+		expect(resolveLocale("zh-Latn,zh;q=0.9,it;q=0.8", ALL_TEN)).toBe("it");
+		expect(resolveLocale("zh-TW,zh-u-ca-gregory;q=0.9", ALL_TEN)).toBe("en-US");
+		expect(resolveLocale("zh-u-ca-gregory", ALL_TEN)).toBe("zh-Hans");
+		expect(resolveLocale("zh-TW,zh-CN;q=0.8", ALL_TEN)).toBe("zh-Hans");
+		expect(resolveLocale("zh-CN,zh;q=0.9,en;q=0.8", ALL_TEN)).toBe("zh-Hans");
+		expect(resolveLocale("zh-TW;q=0.5,zh;q=0.9", ALL_TEN)).toBe("zh-Hans");
+		expect(resolveLocale("zh-TW,zh;q=0.9", [...ALL_TEN, "zh-Hant"])).toBe("zh-Hant");
 	});
 
 	it("preserves regional matching for the other prepared locales", () => {
@@ -46,6 +58,11 @@ describe("resolveLocale", () => {
 			["es-MX", "es-419"],
 			["es-ES", "es-419"],
 			["es", "es-419"],
+			["es-Latn-MX-u-nu-latn", "es-419"],
+			["es-GQ", "en-US"],
+			["es-Cyrl-MX", "en-US"],
+			["hi-Latn", "en-US"],
+			["en-GB, fr;q=0.8", "en-US"],
 			["de-AT", "de"],
 			["it-CH", "it"],
 			["fr-CA", "fr"],
@@ -53,8 +70,14 @@ describe("resolveLocale", () => {
 			["te-IN", "te"],
 			["th-TH", "th"],
 			["my-MM", "my"],
+			["de;q=0, fr;q=0.5", "fr"],
+			["de;q=1.5, fr;q=0.5", "fr"],
+			["de;q=abc, fr;q=0.5", "fr"],
+			["*, fr;q=0.5", "fr"],
 		]) {
 			expect(resolveLocale(header, ALL_TEN), header).toBe(expected);
 		}
+		expect(resolveLocale("pt-PT", ["en-US", "pt-BR"])).toBe("en-US");
+		expect(resolveLocale("pt", ["en-US", "pt-BR"])).toBe("en-US");
 	});
 });

@@ -113,23 +113,25 @@ function textResponse(body: string, status = 200): Response {
 	});
 }
 
-function methodNotAllowed(locale: string): Response {
+function methodNotAllowed(locale: string, varyLocale: boolean): Response {
 	// 405 must include an Allow header per RFC 7231 §6.5.5.
 	return new Response(t("link.http.methodnotallowed", locale), {
 		status: 405,
 		headers: {
 			Allow: "GET, HEAD",
 			"Content-Type": "text/plain; charset=utf-8",
+			...(varyLocale ? { Vary: "Accept-Language" } : {}),
 			...COMMON_SECURITY_HEADERS,
 		},
 	});
 }
 
-function notFound(locale: string): Response {
+function notFound(locale: string, varyLocale: boolean): Response {
 	return new Response(t("link.http.notfound", locale), {
 		status: 404,
 		headers: {
 			"Content-Type": "text/plain; charset=utf-8",
+			...(varyLocale ? { Vary: "Accept-Language" } : {}),
 			...COMMON_SECURITY_HEADERS,
 		},
 	});
@@ -146,7 +148,7 @@ export default {
 		// implicitly by passing through to GET handling; CF Workers handle
 		// HEAD by stripping the body from the GET response.
 		if (method !== "GET" && method !== "HEAD") {
-			return methodNotAllowed(locale);
+			return methodNotAllowed(locale, varyLocale);
 		}
 
 		const host = url.hostname;
@@ -157,13 +159,13 @@ export default {
 		if (url.pathname === "/.well-known/apple-app-site-association") {
 			if (kind === "solstone") return jsonResponse(SOLSTONE_AASA);
 			if (kind === "extro") return jsonResponse(EXTRO_AASA);
-			return notFound(locale);
+			return notFound(locale, varyLocale);
 		}
 
 		// Android assetlinks — App Links verification manifest.
 		if (url.pathname === "/.well-known/assetlinks.json") {
 			if (kind === "solstone") return jsonResponse(ASSETLINKS);
-			return notFound(locale);
+			return notFound(locale, varyLocale);
 		}
 
 		// Install-fallback page. Only reached when iOS / Android did NOT
@@ -171,7 +173,7 @@ export default {
 		// server-side; we use it once to pick the primary CTA, then the
 		// header is gone.
 		if (url.pathname === "/p" || url.pathname === "/j") {
-			if (kind !== "solstone") return notFound(locale);
+			if (kind !== "solstone") return notFound(locale, varyLocale);
 			const ua = request.headers.get("User-Agent") ?? "";
 			return htmlResponse(
 				url.pathname === "/j" ? renderJournal(ua, locale) : renderLanding(ua, locale),
@@ -185,7 +187,7 @@ export default {
 		// Garmin watch companion setup fallback page. Only reached when iOS / Android
 		// did not open an installed solstone phone app via Universal / App Links.
 		if (url.pathname === "/garmin") {
-			if (kind !== "solstone") return notFound(locale);
+			if (kind !== "solstone") return notFound(locale, varyLocale);
 			const ua = request.headers.get("User-Agent") ?? "";
 			return htmlResponse(renderGarmin(ua, locale), 200, {
 				Vary: varyLocale ? "User-Agent, Accept-Language" : "User-Agent",
@@ -194,7 +196,7 @@ export default {
 
 		// The desktop landing page's one script (see `DESKTOP_SCRIPT`).
 		if (url.pathname === "/p.js" || url.pathname === "/j.js") {
-			if (kind !== "solstone") return notFound(locale);
+			if (kind !== "solstone") return notFound(locale, varyLocale);
 			return new Response(url.pathname === "/j.js" ? JOURNAL_SCRIPT : DESKTOP_SCRIPT, {
 				status: 200,
 				headers: {
@@ -224,7 +226,7 @@ export default {
 		// Extro install-fallback page. Only reached when iOS did NOT match
 		// the URL against an installed extro-mobile app.
 		if (url.pathname === "/x/sync") {
-			if (kind !== "extro") return notFound(locale);
+			if (kind !== "extro") return notFound(locale, varyLocale);
 			return htmlResponse(
 				renderExtroSync(locale),
 				200,
@@ -246,6 +248,6 @@ export default {
 			return textResponse(ROBOTS);
 		}
 
-		return notFound(locale);
+		return notFound(locale, varyLocale);
 	},
 } satisfies ExportedHandler;

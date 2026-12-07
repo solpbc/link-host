@@ -128,7 +128,7 @@ describe("link-host Worker", () => {
 		expect(iosRes.headers.get("Content-Type")).toBe("text/html; charset=utf-8");
 		expect(iosRes.headers.get("Content-Security-Policy")).toBe(HTML_CSP);
 		expect(iosRes.headers.get("Set-Cookie")).toBeNull();
-		expect(iosRes.headers.get("Vary")).toBe("User-Agent");
+		expect(iosRes.headers.get("Vary")).toBe("User-Agent, Accept-Language");
 		const iosHtml = await iosRes.text();
 		expect(iosHtml).toContain("https://apps.apple.com/app/id6776850664");
 		expect(iosHtml).toContain(
@@ -166,7 +166,7 @@ describe("link-host Worker", () => {
 	it("keeps journal content under the same restrictive CSP and only local resources", async () => {
 		const res = await get("https://go.solstone.app/j");
 		expect(res.headers.get("Content-Security-Policy")).toBe(HTML_CSP);
-		expect(res.headers.get("Vary")).toBe("User-Agent");
+		expect(res.headers.get("Vary")).toBe("User-Agent, Accept-Language");
 		const html = await res.text();
 		expect(html).toContain('<script src="/j.js" defer>');
 		expect(html).not.toMatch(/<script(?![^>]*src=)/);
@@ -222,7 +222,7 @@ describe("link-host Worker", () => {
 		const claude =
 			"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Claude/2.31226.1 Chrome/152.0.7977.130 Safari/537.36";
 		const res = await get("https://go.solstone.app/j", { headers: { "User-Agent": claude } });
-		expect(res.headers.get("Vary")).toBe("User-Agent");
+		expect(res.headers.get("Vary")).toBe("User-Agent, Accept-Language");
 		const pane = await res.text();
 		expect(pane).toContain('data-target="copy"');
 		expect(pane).toMatch(
