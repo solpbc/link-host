@@ -7,6 +7,22 @@ declare module "*/i18n/generated/esm/link-host/api.mjs" {
 		messageId: string,
 		args?: readonly (readonly [string, unknown])[],
 	): string;
+
+	export function negotiateAcceptLanguage(
+		header: string | null | undefined,
+		packaged: Iterable<string> | undefined,
+		options: { readonly fallback: null },
+	): string | null;
+	export function negotiateAcceptLanguage(
+		header: string | null | undefined,
+		packaged?: Iterable<string>,
+		options?: { readonly fallback?: string },
+	): string;
+	export function negotiateAcceptLanguage(
+		header: string | null | undefined,
+		packaged: Iterable<string> | undefined,
+		options: { readonly fallback?: string | null },
+	): string | null;
 }
 
 declare module "*/i18n/generated/esm/link-host/catalogs.mjs" {
