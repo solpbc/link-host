@@ -95,3 +95,5 @@ link.pair.thislinkworksonceandonlyfora = ce lien ne fonctionne qu’une fois, pe
 link.pair.thispagesaddressisyourpairinglink = l’adresse de cette page est ton lien d’association. copie-la depuis la barre d’adresse, ouvre l’app solstone sur cet ordinateur et colle-la là où l’app te demande le lien.
 
 link.pair.youopenedapairinglinkbutsolstonemobile = tu as ouvert un lien d’association, mais l’app solstone manque. installe-la pour terminer.
+
+link.pair.confirmnote = si la configuration initiale te demande de confirmer la marque de ton journal, exécute { $confirm } avant de relancer l’app.

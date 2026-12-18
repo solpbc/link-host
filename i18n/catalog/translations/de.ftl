@@ -95,3 +95,5 @@ link.pair.thislinkworksonceandonlyfora = dieser Link funktioniert nur einmal und
 link.pair.thispagesaddressisyourpairinglink = die Adresse dieser Seite ist dein Kopplungslink. Kopiere sie aus der Adresszeile, öffne die solstone-App auf diesem Computer und füge sie ein, wenn die App danach fragt.
 
 link.pair.youopenedapairinglinkbutsolstonemobile = du hast einen Kopplungslink geöffnet, aber die solstone-App ist noch nicht installiert. Installiere sie, um abzuschließen.
+
+link.pair.confirmnote = wenn die Ersteinrichtung dich auffordert, die mark deines Journals zu bestätigen, führe { $confirm } aus, bevor du die App wieder startest.

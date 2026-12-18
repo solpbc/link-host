@@ -95,3 +95,5 @@ link.garmin.body = el audio de voz de tu reloj pasa a la app de solstone en tu t
 link.garmin.cta = obtener la app de solstone para android
 
 link.garmin.cta.iphone = obtener la app de solstone para iphone
+
+link.pair.confirmnote = si la configuración inicial te pide confirmar la marca de tu diario, ejecuta { $confirm } antes de volver a iniciar la app.

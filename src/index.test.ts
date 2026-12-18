@@ -250,6 +250,7 @@ describe("link-host Worker", () => {
 		expect(desktop).toContain("on linux, you can also save the link as pairing-link.txt and run:");
 		expect(desktop).not.toContain("save it as pairing-link.txt");
 		expect(desktop).toContain("solstone-linux setup &lt; pairing-link.txt");
+		expect(desktop).toContain("run solstone-linux confirm before starting the app again.");
 		expect(desktop.indexOf("solstone app on this computer")).toBeLessThan(
 			desktop.indexOf("get solstone for iphone"),
 		);

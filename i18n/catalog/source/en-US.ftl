@@ -68,3 +68,5 @@ link.garmin.heading = connect your Garmin watch.
 link.garmin.body = voice audio from your watch moves to the solstone app on your phone, and from there into your journal. install the solstone app, then open this link again from your watch.
 link.garmin.cta = get the solstone app for android
 link.garmin.cta.iphone = get the solstone app for iphone
+
+link.pair.confirmnote = if setup asks you to confirm your journal's mark, run { $confirm } before starting the app again.

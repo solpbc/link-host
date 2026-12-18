@@ -95,3 +95,5 @@ link.pair.thislinkworksonceandonlyfora = ဂျာနယ်တွင် လင�
 link.pair.thispagesaddressisyourpairinglink = ဤစာမျက်နှာ၏ လိပ်စာက တွဲချိတ်လင့်ခ် ဖြစ်သည်။ လိပ်စာအကွက်မှ ကူးယူပါ။ ဤကွန်ပျူတာတွင် solstone အက်ပ်ကိုဖွင့်ပြီး အက်ပ်က လင့်ခ်တောင်းသည့်နေရာတွင် ကူးထည့်ပါ။
 
 link.pair.youopenedapairinglinkbutsolstonemobile = တွဲချိတ်လင့်ခ်ကို ဖွင့်ထားသော်လည်း solstone အက်ပ် မရှိသေးပါ။ အပြီးသတ်ရန် အက်ပ်ကို ထည့်သွင်းပါ။
+
+link.pair.confirmnote = ကနဦး စီစဉ်သတ်မှတ်မှုက သင့်ဂျာနယ်အမှတ်အသားကို အတည်ပြုရန် တောင်းဆိုပါက အက်ပ်ကို ပြန်မစတင်မီ { $confirm } ကို လုပ်ဆောင်ပါ။

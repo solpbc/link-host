@@ -64,6 +64,8 @@ m6c696e6b2e6a6f75726e616c2e706173746568696e74 = füge ihn jetzt in die Adresszei
 
 m6c696e6b2e6a6f75726e616c2e7469746c65 = dein Journal öffnen
 
+m6c696e6b2e706169722e636f6e6669726d6e6f7465 = wenn die Ersteinrichtung dich auffordert, die mark deines Journals zu bestätigen, führe { "solstone-linux confirm" } aus, bevor du die App wieder startest.
+
 m6c696e6b2e706169722e646f6e7468617665746865736f6c73746f6e656170706f6e74686973 = hast du die solstone-App auf diesem Computer noch nicht?
 
 m6c696e6b2e706169722e66696e69736870616972696e67676f736f6c73746f6e65617070 = Kopplung abschließen · { "go.solstone.app" }

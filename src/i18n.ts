@@ -62,6 +62,7 @@ export const MESSAGE_IDS = [
 	"link.pair.getsolstoneforandroid",
 	"link.pair.getsolstoneforiphone",
 	"link.pair.onlinuxyoucanalsosaveitas",
+	"link.pair.confirmnote",
 	"link.pair.openinthesolstoneapp",
 	"link.pair.orpasteitinyourself",
 	"link.pair.pairadevicegosolstoneapp",

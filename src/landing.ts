@@ -110,6 +110,7 @@ function renderDesktop(offerOpenApp: boolean, locale: string): string {
 		${openApp}<p class="sub">${t("link.pair.thispagesaddressisyourpairinglink", locale)}</p>
 		<p class="note">${t("link.pair.onlinuxyoucanalsosaveitas", locale)}</p>
 		<pre class="command">${DESKTOP_LINUX_COMMAND.replace("<", "&lt;")}</pre>
+		<p class="note">${t("link.pair.confirmnote", locale)}</p>
 		<p class="note">${t("link.pair.thislinkworksonceandonlyfora", locale)}</p>
 		<p class="note">${t("link.pair.donthavethesolstoneapponthis", locale)} <a href="${INSTALL_URL}">${t("link.pair.solstoneappinstall", locale)}</a></p>
 		<p class="note phone">${t("link.pair.pairingaphoneinstead", locale)}</p>

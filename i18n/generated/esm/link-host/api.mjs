@@ -227,6 +227,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "link.pair.confirmnote": {
+    resourceKey: "m6c696e6b2e706169722e636f6e6669726d6e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "link.pair.donthavethesolstoneapponthis": {
     resourceKey: "m6c696e6b2e706169722e646f6e7468617665746865736f6c73746f6e656170706f6e74686973",
     formatIntent: "text",

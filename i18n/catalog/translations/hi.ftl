@@ -95,3 +95,5 @@ link.pair.thislinkworksonceandonlyfora = आपका जर्नल यह ल
 link.pair.thispagesaddressisyourpairinglink = इस पेज का पता जोड़ी बनाने का लिंक है। इसे एड्रेस बार से कॉपी करें, इस कंप्यूटर पर solstone ऐप खोलें और ऐप में लिंक माँगे जाने पर इसे पेस्ट करें।
 
 link.pair.youopenedapairinglinkbutsolstonemobile = आपने जोड़ी बनाने का लिंक खोला है, लेकिन solstone ऐप अभी इंस्टॉल नहीं है। जोड़ी बनाने के लिए इसे इंस्टॉल करें।
+
+link.pair.confirmnote = अगर सेटअप आपसे अपने जर्नल के निशान की पुष्टि करने के लिए कहे, तो ऐप फिर से शुरू करने से पहले { $confirm } चलाएँ।

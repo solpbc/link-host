@@ -64,6 +64,8 @@ m6c696e6b2e6a6f75726e616c2e706173746568696e74 = ora incollalo nella barra degli 
 
 m6c696e6b2e6a6f75726e616c2e7469746c65 = apri il tuo diario
 
+m6c696e6b2e706169722e636f6e6669726d6e6f7465 = se la configurazione iniziale ti chiede di confermare la marca del tuo diario, esegui { "solstone-linux confirm" } prima di avviare di nuovo l'app.
+
 m6c696e6b2e706169722e646f6e7468617665746865736f6c73746f6e656170706f6e74686973 = non hai ancora l'app di solstone su questo computer?
 
 m6c696e6b2e706169722e66696e69736870616972696e67676f736f6c73746f6e65617070 = finisci l'abbinamento · { "go.solstone.app" }

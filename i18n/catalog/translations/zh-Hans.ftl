@@ -95,3 +95,5 @@ link.pair.thislinkworksonceandonlyfora = 此链接只能使用一次，而且只
 link.pair.thispagesaddressisyourpairinglink = 此页面的地址就是你的配对链接。先从地址栏复制链接，再在这台电脑上打开 solstone 应用，等应用要求输入配对链接时粘贴。
 
 link.pair.youopenedapairinglinkbutsolstonemobile = 你打开了一个配对链接，但还没有安装 solstone 应用。安装后即可完成。
+
+link.pair.confirmnote = 如果首次设置要求你确认你的 journal 标记，在再次启动应用前运行 { $confirm }。

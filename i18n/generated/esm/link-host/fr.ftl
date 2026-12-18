@@ -64,6 +64,8 @@ m6c696e6b2e6a6f75726e616c2e706173746568696e74 = colle-le maintenant dans la barr
 
 m6c696e6b2e6a6f75726e616c2e7469746c65 = ouvrir ton journal
 
+m6c696e6b2e706169722e636f6e6669726d6e6f7465 = si la configuration initiale te demande de confirmer la marque de ton journal, exécute { "solstone-linux confirm" } avant de relancer l’app.
+
 m6c696e6b2e706169722e646f6e7468617665746865736f6c73746f6e656170706f6e74686973 = l’app solstone manque sur cet ordinateur ?
 
 m6c696e6b2e706169722e66696e69736870616972696e67676f736f6c73746f6e65617070 = terminer l’association · { "go.solstone.app" }

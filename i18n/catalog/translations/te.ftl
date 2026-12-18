@@ -95,3 +95,5 @@ link.garmin.body = మీ వాచ్‌లోని గొంతు ఆడి�
 link.garmin.cta = android కోసం solstone యాప్‌ను పొందండి
 
 link.garmin.cta.iphone = iphone కోసం solstone యాప్‌ను పొందండి
+
+link.pair.confirmnote = మీ జర్నల్ మార్క్‌ను నిర్ధారించమని సెటప్ అడిగితే, యాప్‌ను మళ్ళీ స్టార్ట్ చేసే ముందు { $confirm } రన్ చేయండి.

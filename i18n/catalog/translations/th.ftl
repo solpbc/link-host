@@ -95,3 +95,5 @@ link.pair.thislinkworksonceandonlyfora = ลิงก์นี้ใช้ได
 link.pair.thispagesaddressisyourpairinglink = ที่อยู่ของหน้านี้คือลิงก์จับคู่ของคุณ คัดลอกจากแถบที่อยู่ เปิดแอป solstone บนคอมพิวเตอร์เครื่องนี้ แล้ววางลิงก์ในช่องที่แอปถามหา
 
 link.pair.youopenedapairinglinkbutsolstonemobile = คุณเปิดลิงก์จับคู่แล้ว แต่ยังไม่ได้ติดตั้งแอป solstone ติดตั้งแอปเพื่อจับคู่ให้เสร็จ
+
+link.pair.confirmnote = หากขั้นตอนการตั้งค่าขอให้คุณยืนยันเครื่องหมายของ journal ของคุณ ให้เรียกใช้ { $confirm } ก่อนเปิดแอปอีกครั้ง

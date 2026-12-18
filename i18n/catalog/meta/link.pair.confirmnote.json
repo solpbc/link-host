@@ -1,0 +1,23 @@
+{
+  "description": "Guidance during device pairing",
+  "context": "link.pair.confirmnote",
+  "surfaces": [
+    "link-host"
+  ],
+  "bundles": [
+    "link-host"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 189,
+  "source_revision": "ec6b9b8a5cf092df95474991dba8479b5f5b63faf633194560e052a91e308851",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "confirm",
+      "kind": "accepted-input",
+      "value": "solstone-linux confirm"
+    }
+  ]
+}
