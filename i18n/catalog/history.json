@@ -374,6 +374,18 @@
       "selector": null
     },
     {
+      "id": "link.journal.nojs",
+      "resource": "m6c696e6b2e6a6f75726e616c2e6e6f6a73",
+      "namespace": "link.journal",
+      "owner": "link-host",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "link.journal.open",
       "resource": "m6c696e6b2e6a6f75726e616c2e6f70656e",
       "namespace": "link.journal",

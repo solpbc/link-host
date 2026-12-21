@@ -58,6 +58,8 @@ m6c696e6b2e6a6f75726e616c2e696e76616c6964 = ลิงก์ journal นี้ใ
 
 m6c696e6b2e6a6f75726e616c2e6d697373696e67 = ลิงก์นี้ไม่สมบูรณ์
 
+m6c696e6b2e6a6f75726e616c2e6e6f6a73 = this page needs JavaScript to open your journal link. turn it on and reload, or open the link in another browser.
+
 m6c696e6b2e6a6f75726e616c2e6f70656e = เปิดในแอป solstone
 
 m6c696e6b2e6a6f75726e616c2e70616e65626f6479 = เบราว์เซอร์ในตัวของ Claude เปิดแอป solstone ไม่ได้ คัดลอกลิงก์นี้แล้ววางในเบราว์เซอร์ที่คุณใช้ตามปกติ

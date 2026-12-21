@@ -58,6 +58,8 @@ m6c696e6b2e6a6f75726e616c2e696e76616c6964 = ce lien vers le journal est invalide
 
 m6c696e6b2e6a6f75726e616c2e6d697373696e67 = ce lien est incomplet
 
+m6c696e6b2e6a6f75726e616c2e6e6f6a73 = this page needs JavaScript to open your journal link. turn it on and reload, or open the link in another browser.
+
 m6c696e6b2e6a6f75726e616c2e6f70656e = ouvrir dans l’app solstone
 
 m6c696e6b2e6a6f75726e616c2e70616e65626f6479 = le navigateur intégré de Claude ne peut pas ouvrir l’app solstone. copie ce lien, puis colle-le dans ton navigateur habituel.

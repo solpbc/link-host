@@ -57,6 +57,8 @@ link.journal.missing = this link isn't complete
 
 link.journal.invalid = this journal link isn't valid
 
+link.journal.nojs = this page needs JavaScript to open your journal link. turn it on and reload, or open the link in another browser.
+
 link.journal.copyagain = copy the full link from your chat and open it again.
 
 link.journal.footer = sol pbc · open source

@@ -38,6 +38,7 @@ export const MESSAGE_IDS = [
 	"link.journal.installdesktop",
 	"link.journal.missing",
 	"link.journal.invalid",
+	"link.journal.nojs",
 	"link.journal.copyagain",
 	"link.journal.footer",
 	"link.journal.applebadge",

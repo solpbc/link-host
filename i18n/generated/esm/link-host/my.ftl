@@ -58,6 +58,8 @@ m6c696e6b2e6a6f75726e616c2e696e76616c6964 = ဤဂျာနယ်လင့်ခ
 
 m6c696e6b2e6a6f75726e616c2e6d697373696e67 = ဤလင့်ခ် မပြည့်စုံပါ။
 
+m6c696e6b2e6a6f75726e616c2e6e6f6a73 = this page needs JavaScript to open your journal link. turn it on and reload, or open the link in another browser.
+
 m6c696e6b2e6a6f75726e616c2e6f70656e = solstone အက်ပ်တွင် ဖွင့်
 
 m6c696e6b2e6a6f75726e616c2e70616e65626f6479 = Claude တွင် ပါသည့် ဘရောက်ဇာက solstone အက်ပ်ကို ဖွင့်မပေးနိုင်ပါ။ ဤလင့်ခ်ကို ကူးယူပြီး သုံးနေကျ ဘရောက်ဇာထဲ ထည့်ပါ။

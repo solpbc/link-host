@@ -19,7 +19,7 @@
 //     GET  /x/sync                                  →  extro install-fallback
 //   both hosts:
 //     GET  /                                        →  bare host page (host-derived), noindex
-//     GET  /robots.txt                              →  disallow /p, /x; allow / and /.well-known/
+//     GET  /robots.txt                              →  disallow /p, /j, /x; allow / and /.well-known/
 //     *    *                                        →  404
 //     POST/PUT/DELETE/PATCH *                       →  405
 //
@@ -27,8 +27,8 @@
 //   - No cookies set, anywhere.
 //   - No analytics, no third-party scripts in served content.
 //   - Strict CSP on HTML responses; `connect-src 'none'` blocks scripted
-//     connection APIs. The only JavaScript is the desktop page's same-origin
-//     open-in-app script, which reads the fragment and makes no requests.
+//     connection APIs. The only JavaScript is same-origin handoff scripts
+//     (`/p.js`, `/j.js`), which read the fragment and make no requests.
 //   - The URL fragment is processed client-side per RFC 3986 and never enters
 //     the HTTP request, independently of platform logging configuration.
 //   - `wrangler.toml` turns Workers Logs off, invocation events included. This
@@ -63,9 +63,8 @@ function hostKind(hostname: string): HostKind {
 // - `script-src 'self'` — no inline scripts; any future script would be
 //   served from this origin and visible in the repo.
 // - `frame-ancestors 'none'` — never embed this in another site.
-// - `img-src 'self'` — no third-party images. Today the pages use no
-//   images at all; the directive sets the ceiling for future copy
-//   iterations.
+// - `img-src 'self'` — no third-party images; store badges on `/j` are served
+//   locally from `/j-assets/*`.
 const HTML_CSP =
 	"default-src 'self'; img-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'";
 

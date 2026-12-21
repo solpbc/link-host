@@ -58,6 +58,8 @@ m6c696e6b2e6a6f75726e616c2e696e76616c6964 = 此 journal 链接无效
 
 m6c696e6b2e6a6f75726e616c2e6d697373696e67 = 此链接不完整
 
+m6c696e6b2e6a6f75726e616c2e6e6f6a73 = this page needs JavaScript to open your journal link. turn it on and reload, or open the link in another browser.
+
 m6c696e6b2e6a6f75726e616c2e6f70656e = 在 solstone 应用中打开
 
 m6c696e6b2e6a6f75726e616c2e70616e65626f6479 = Claude 的内置浏览器无法打开 solstone 应用。复制此链接，然后粘贴到你常用的浏览器。

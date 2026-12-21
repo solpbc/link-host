@@ -243,6 +243,19 @@ describe("link-host Worker", () => {
 		expect(chromeos).not.toContain('id="open-app"');
 		expect(chromeos).not.toContain('class="recovery"');
 		expect(chromeos).toContain('<section class="install">');
+		expect(chromeos).not.toContain(t("link.journal.installbody"));
+		expect(chromeos).toContain('<section id="missing" hidden>');
+		expect(chromeos).toContain('<noscript><section id="nojs">');
+		const unknownUa = await (
+			await get("https://go.solstone.app/j", {
+				headers: { "User-Agent": "" },
+			})
+		).text();
+		expect(unknownUa).toContain('data-target=""');
+		expect(unknownUa).not.toContain('id="open-app"');
+		expect(unknownUa).not.toContain('class="recovery"');
+		expect(unknownUa).toContain('<section class="install">');
+		expect(unknownUa).not.toContain(t("link.journal.installbody"));
 		const safari = await (
 			await get("https://go.solstone.app/j", {
 				headers: { "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 15_0) Safari/605.1.15" },

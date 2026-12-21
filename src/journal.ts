@@ -4,6 +4,14 @@
 import { SOURCE_LOCALE, htmlLang, t } from "./i18n";
 import { JOURNAL_TOKENS } from "./journal-tokens";
 
+function escapeHtml(value: string): string {
+	return value
+		.replace(/&/g, "&amp;")
+		.replace(/"/g, "&quot;")
+		.replace(/</g, "&lt;")
+		.replace(/>/g, "&gt;");
+}
+
 export function renderJournal(userAgent: string, locale: string = SOURCE_LOCALE): string {
 	const android = /android/i.test(userAgent);
 	const supported = android || /iphone|ipad|ipod|macintosh|windows|linux/i.test(userAgent);
@@ -26,26 +34,26 @@ export function renderJournal(userAgent: string, locale: string = SOURCE_LOCALE)
 		/safari/i.test(userAgent) && !/chrome|chromium|crios|edg|firefox|fxios|opr/i.test(userAgent);
 	const autoOpen = target === "scheme" && !mobileApple && !safari;
 	const autoOpenControl = autoOpen
-		? `\n<label class="auto-open" id="auto-open-label" hidden><input type="checkbox" id="auto-open"><span>${t("link.journal.autoopen", locale)}</span></label>`
+		? `\n<label class="auto-open" id="auto-open-label" hidden><input type="checkbox" id="auto-open"><span>${escapeHtml(t("link.journal.autoopen", locale))}</span></label>`
 		: "";
 	const handoff = pane
-		? `<p class="intro">${t("link.journal.panebody", locale)}</p>
-<button class="primary" id="copy-link" type="button" data-copied="${t("link.journal.copied", locale)}">${t("link.journal.copylink", locale)}</button>
-<p class="copied" id="copied" role="status" data-text="${t("link.journal.pastehint", locale)}" data-failed="${t("link.journal.copyfailed", locale)}"></p>`
+		? `<p class="intro">${escapeHtml(t("link.journal.panebody", locale))}</p>
+<button class="primary" id="copy-link" type="button" data-copied="${escapeHtml(t("link.journal.copied", locale))}">${escapeHtml(t("link.journal.copylink", locale))}</button>
+<p class="copied" id="copied" role="status" data-text="${escapeHtml(t("link.journal.pastehint", locale))}" data-failed="${escapeHtml(t("link.journal.copyfailed", locale))}"></p>`
 		: target === ""
-			? `<p class="intro">${t("link.journal.unsupportedbody", locale)}</p>`
-			: `<p class="intro">${t("link.journal.body", locale)}</p>
-<a class="primary" id="open-app">${t("link.journal.open", locale)}</a>${autoOpenControl}
-<section class="recovery"><h2>${t("link.journal.fallbacktitle", locale)}</h2><p>${t("link.journal.fallbackbody", locale)}</p></section>`;
-	const installContent = `${target === "" ? "" : `<p>${t("link.journal.installbody", locale)}</p>\n`}<div class="badges">
-<a href="https://apps.apple.com/app/id6776850664"><img src="/j-assets/badge-app-store.svg" alt="${t("link.journal.applebadge", locale)}" height="40"></a>
-<a href="https://play.google.com/store/apps/details?id=app.solstone.observer.phone"><img src="/j-assets/badge-google-play.png" alt="${t("link.journal.googlebadge", locale)}" height="40"></a>
-</div><a class="install-link" href="https://solstone.app/install">${t("link.journal.installdesktop", locale)}</a>
-<p class="attribution">${t("link.journal.attribution", locale)}</p>`;
+			? `<p class="intro">${escapeHtml(t("link.journal.unsupportedbody", locale))}</p>`
+			: `<p class="intro">${escapeHtml(t("link.journal.body", locale))}</p>
+<a class="primary" id="open-app">${escapeHtml(t("link.journal.open", locale))}</a>${autoOpenControl}
+<section class="recovery"><h2>${escapeHtml(t("link.journal.fallbacktitle", locale))}</h2><p>${escapeHtml(t("link.journal.fallbackbody", locale))}</p></section>`;
+	const installContent = `${target === "" ? "" : `<p>${escapeHtml(t("link.journal.installbody", locale))}</p>\n`}<div class="badges">
+<a href="https://apps.apple.com/app/id6776850664"><img src="/j-assets/badge-app-store.svg" alt="${escapeHtml(t("link.journal.applebadge", locale))}" height="40"></a>
+<a href="https://play.google.com/store/apps/details?id=app.solstone.observer.phone"><img src="/j-assets/badge-google-play.png" alt="${escapeHtml(t("link.journal.googlebadge", locale))}" height="40"></a>
+</div><a class="install-link" href="https://solstone.app/install">${escapeHtml(t("link.journal.installdesktop", locale))}</a>
+<p class="attribution">${escapeHtml(t("link.journal.attribution", locale))}</p>`;
 	const installSection =
 		target === ""
-			? `<section class="install"><h2>${t("link.journal.installtitle", locale)}</h2>${installContent}</section>`
-			: `<details><summary>${t("link.journal.installtitle", locale)}</summary>${installContent}</details>`;
+			? `<section class="install"><h2>${escapeHtml(t("link.journal.installtitle", locale))}</h2>${installContent}</section>`
+			: `<details><summary>${escapeHtml(t("link.journal.installtitle", locale))}</summary>${installContent}</details>`;
 	return `<!doctype html>
 <html lang="${htmlLang(locale)}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -72,12 +80,13 @@ footer{font-size:12px;margin-top:48px;color:var(--ink-soft)}
 </style></head><body><div class="stage">
 <main data-target="${target}">
 <section id="ready" hidden>
-<h1>${t("link.journal.title", locale)}</h1>${handoff}
+<h1>${escapeHtml(t("link.journal.title", locale))}</h1>${handoff}
 ${installSection}
 </section>
-<section id="missing"><h1>${t("link.journal.missing", locale)}</h1><p>${t("link.journal.copyagain", locale)}</p></section>
-<section id="invalid" hidden><h1>${t("link.journal.invalid", locale)}</h1><p>${t("link.journal.copyagain", locale)}</p></section>
-</main><footer><a href="https://github.com/solpbc/link-host">${t("link.journal.footer", locale)}</a></footer>
+<section id="missing" hidden><h1>${escapeHtml(t("link.journal.missing", locale))}</h1><p>${escapeHtml(t("link.journal.copyagain", locale))}</p></section>
+<section id="invalid" hidden><h1>${escapeHtml(t("link.journal.invalid", locale))}</h1><p>${escapeHtml(t("link.journal.copyagain", locale))}</p></section>
+<noscript><section id="nojs"><h1>${escapeHtml(t("link.journal.title", locale))}</h1><p>${escapeHtml(t("link.journal.nojs", locale))}</p></section></noscript>
+</main><footer><a href="https://github.com/solpbc/link-host">${escapeHtml(t("link.journal.footer", locale))}</a></footer>
 </div><script src="/j.js" defer></script></body></html>`;
 }
 
@@ -100,6 +109,7 @@ export const JOURNAL_SCRIPT = `(function () {
 	var invalid = document.getElementById("invalid");
 	var storage = null;
 	var lastAutoToken = "";
+	var copySeq = 0;
 	function readAutoOpen() {
 		if (!storage) return false;
 		try {
@@ -175,6 +185,7 @@ export const JOURNAL_SCRIPT = `(function () {
 		else location.href = state.href;
 	}
 	function reset() {
+		copySeq += 1;
 		if (!copy) return;
 		copy.textContent = copyLabel;
 		copied.textContent = "";
@@ -188,6 +199,7 @@ export const JOURNAL_SCRIPT = `(function () {
 	});
 	window.addEventListener("pageshow", function () {
 		if (storage && autoBox) autoBox.checked = readAutoOpen();
+		reset();
 		refresh();
 	});
 	if (autoBox && storage) {
@@ -212,23 +224,27 @@ export const JOURNAL_SCRIPT = `(function () {
 	if (copy) {
 		copy.addEventListener("click", function () {
 			if (!refresh()) return;
+			copySeq += 1;
+			var seq = copySeq;
 			var full = location.origin + location.pathname + "#" + location.hash.slice(1);
 			function done() {
+				if (seq !== copySeq) return;
 				copy.textContent = copy.getAttribute("data-copied");
 				copied.textContent = copied.getAttribute("data-text");
 			}
 			function fail() {
+				if (seq !== copySeq) return;
 				copy.textContent = copyLabel;
-				var msg = copied.getAttribute("data-failed");
-				if (msg) copied.textContent = msg;
+				copied.textContent = copied.getAttribute("data-failed") || "";
 			}
 			function fallback() {
+				if (seq !== copySeq) return;
 				var area = document.createElement("textarea");
 				var ok = false;
 				area.value = full;
 				document.body.appendChild(area);
-				area.select();
 				try {
+					area.select();
 					ok = Boolean(document.execCommand("copy"));
 				} catch (e) {
 					ok = false;

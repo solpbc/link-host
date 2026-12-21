@@ -1807,6 +1807,13 @@
       ]
     },
     {
+      "id": "link.journal.nojs",
+      "source": "b16a789d8a42b0953f90a145862c87f6ff532bccb8a3694afd5f7aad1da010d3",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "link.journal.open",
       "source": "db850f4dd321ed87af6c619f1c508acd779081efa2a23df5707c2e437a4901a2",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",

@@ -29,18 +29,11 @@ const SOURCE_FTL_PATH = path.join(ROOT, "i18n/catalog/source/en-US.ftl");
 const LOWERED_FTL_PATH = path.join(ROOT, "i18n/generated/esm/link-host/en-US.ftl");
 const CATALOGS_MJS_PATH = path.join(ROOT, "i18n/generated/esm/link-host/catalogs.mjs");
 
-// Third-party trademark/badge text and bare URL link text kept verbatim.
-const VERBATIM_MESSAGE_IDS = new Set([
-	"link.journal.applebadge",
-	"link.journal.googlebadge",
-	"link.journal.attribution",
-	"link.pair.solstoneappinstall",
-]);
-
 // Fixed marks and literal URLs/domains preserved unmutated inside static text.
+// Domains/URLs appear before bare `solstone` so `solstone.app` stays intact;
 // `sol pbc` stays intact so `/` linkification continues to match.
 const PRESERVED_SPAN_RE =
-	/(https?:\/\/[^\s]+|github\.com\/solpbc\/link-host|solstone\.app\/install|go\.solstone\.app|solstone\.me|solstone|sol pbc|\bvit\b|[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:app|org)(?:\/[^\s.,;:]*)?)/g;
+	/(https?:\/\/[^\s]+|github\.com\/solpbc\/link-host|[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:app|org|me)(?:\/[^\s.,;:]*)?|solstone|sol pbc|\bvit\b)/g;
 
 const VOWEL_MAP = {
 	a: "áá",
@@ -99,8 +92,16 @@ function messageResourceKey(id) {
 function loadSourceCatalog() {
 	const raw = fs.readFileSync(SOURCE_FTL_PATH, "utf8");
 	const entries = new Map();
-	for (const match of raw.matchAll(/^([a-z0-9_.]+)\s*=\s*(.+)$/gm)) {
-		entries.set(match[1], match[2].trim());
+	let currentId = null;
+	for (const line of raw.split(/\r?\n/)) {
+		if (!line.trim() || line.trimStart().startsWith("#")) continue;
+		const match = line.match(/^([a-z0-9_.-]+)\s*=\s*(.*)$/);
+		if (match) {
+			currentId = match[1];
+			entries.set(currentId, match[2].trim());
+		} else if (currentId && /^\s+/.test(line)) {
+			entries.set(currentId, `${entries.get(currentId)}\n${line.trim()}`);
+		}
 	}
 	return entries;
 }
@@ -163,12 +164,6 @@ function pseudoPattern(pattern) {
 }
 
 function buildPseudoFtl(sourceEntries) {
-	const verbatimKeys = new Map();
-	for (const id of VERBATIM_MESSAGE_IDS) {
-		if (!sourceEntries.has(id)) continue;
-		verbatimKeys.set(messageResourceKey(id), sourceEntries.get(id));
-	}
-
 	const lowered = fs.readFileSync(LOWERED_FTL_PATH, "utf8");
 	const resource = new FluentResource(lowered);
 	assert.equal(
@@ -179,10 +174,6 @@ function buildPseudoFtl(sourceEntries) {
 
 	const lines = [];
 	for (const entry of resource.body) {
-		if (verbatimKeys.has(entry.id)) {
-			lines.push(`${entry.id} = ${verbatimKeys.get(entry.id)}`);
-			continue;
-		}
 		assert.equal(
 			Object.keys(entry.attributes ?? {}).length,
 			0,
@@ -273,37 +264,48 @@ function assertOnlyAllowlistedRuns(text, allowPhrases, label) {
 	);
 }
 
+function stripScriptsAndStyles(html) {
+	return html
+		.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "")
+		.replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "");
+}
+
 function extractTagAttributes(html, attrName) {
+	const cleaned = stripScriptsAndStyles(html);
 	const results = [];
-	const re = new RegExp(`\\b${attrName}="([^"]*)"`, "gi");
-	for (const match of html.matchAll(re)) {
-		results.push(decodeEntities(match[1]));
+	const re = new RegExp(`\\b${attrName}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`, "gi");
+	for (const match of cleaned.matchAll(re)) {
+		results.push(decodeEntities(match[1] ?? match[2] ?? ""));
 	}
 	return results;
 }
 
+const BLOCK_BOUNDARY_RE =
+	/<\/?(?:body|div|main|section|header|footer|article|nav|aside|noscript|details|summary|h[1-6]|p|ul|ol|li|figure|figcaption|blockquote|hr|br|table|thead|tbody|tr|td|th|form|fieldset|label|button)\b[^>]*>/gi;
+
 function extractBlockTexts(html) {
-	const withoutNonVisible = html
-		.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "")
-		.replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "");
+	const withoutNonVisible = stripScriptsAndStyles(html);
 
 	const blocks = [];
 	for (const title of withoutNonVisible.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gi)) {
 		blocks.push({ kind: "title", text: decodeEntities(title[1]).trim() });
 	}
-	for (const pre of withoutNonVisible.matchAll(/<pre\b[^>]*>([\s\S]*?)<\/pre>/gi)) {
-		blocks.push({ kind: "pre", text: decodeEntities(pre[1]).trim() });
-	}
-	const blockRe = /<(h[1-6]|p|summary|button|footer|label)\b[^>]*>([\s\S]*?)<\/\1>/gi;
-	for (const match of withoutNonVisible.matchAll(blockRe)) {
-		const inner = match[2].replace(/<[^>]+>/g, " ");
-		const text = decodeEntities(inner).replace(/\s+/g, " ").trim();
-		if (text) blocks.push({ kind: match[1].toLowerCase(), text });
-	}
-	// Standalone anchor CTAs and install links (not wrapped in <p>/<footer>).
-	for (const match of withoutNonVisible.matchAll(/<a\b[^>]*class="[^"]*\b(?:cta|install-link)\b[^"]*"[^>]*>([\s\S]*?)<\/a>/gi)) {
-		const text = decodeEntities(match[1].replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
-		if (text) blocks.push({ kind: "a.cta", text });
+	const bodyMatch = withoutNonVisible.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i);
+	assert.ok(bodyMatch, "HTML document missing <body>");
+	let body = bodyMatch[1];
+	body = body.replace(/<pre\b[^>]*>([\s\S]*?)<\/pre>/gi, (_m, inner) => {
+		blocks.push({ kind: "pre", text: decodeEntities(inner).trim() });
+		return "\n";
+	});
+	// Split on every block element boundary so standalone anchors like
+	// `<a class="primary" id="open-app">` and any text in `<div>`/`<section>`/
+	// `<noscript>` are checked while keeping inline tags inside phrasing blocks intact.
+	const chunks = body.split(BLOCK_BOUNDARY_RE);
+	for (const chunk of chunks) {
+		const text = decodeEntities(chunk.replace(/<[^>]+>/g, " "))
+			.replace(/\s+/g, " ")
+			.trim();
+		if (text) blocks.push({ kind: "body", text });
 	}
 	return blocks;
 }
@@ -392,11 +394,16 @@ function createFakeJournalDom(html, { hash = "", storage = null, clipboard = nul
 			}
 		: null;
 
-	const copyBtnMatch = html.match(/<button[^>]*id="copy-link"[^>]*data-copied="([^"]*)"[^>]*>([\s\S]*?)<\/button>/);
+	const copyBtnMatch = html.match(/<button\b([^>]*\bid="copy-link"[^>]*)>([\s\S]*?)<\/button>/);
+	const copyAttr = (name) => {
+		if (!copyBtnMatch) return null;
+		const m = copyBtnMatch[1].match(new RegExp(`\\b${name}="([^"]*)"`));
+		return m ? decodeEntities(m[1]) : null;
+	};
 	const copy = copyBtnMatch
 		? {
 				textContent: decodeEntities(copyBtnMatch[2]).trim(),
-				getAttribute: (k) => (k === "data-copied" ? decodeEntities(copyBtnMatch[1]) : null),
+				getAttribute: (k) => copyAttr(k),
 				addEventListener: (e, fn) => {
 					if (e === "click") copyClick = fn;
 				},
@@ -565,25 +572,21 @@ async function flushMicrotasks() {
 
 async function runStrictChecks(worker, sourceEntries, metaInfo) {
 	const { protectedLiterals } = metaInfo;
-	const verbatimAllow = new Set();
-	for (const id of VERBATIM_MESSAGE_IDS) {
-		if (sourceEntries.has(id)) verbatimAllow.add(sourceEntries.get(id));
-	}
-	const allowPhrases = new Set([...protectedLiterals, ...verbatimAllow]);
+	const allowPhrases = new Set([...protectedLiterals]);
 	const pseudoFtl = buildPseudoFtl(sourceEntries);
 
-	// 1. Check that every catalog message was pseudo-localized (or explicitly verbatim)
+	// 1. Check that every catalog message was pseudo-localized
 	// and that protected_slots literals remain intact outside ⟦...⟧.
+	assert.ok(
+		sourceEntries.size >= 53,
+		`Expected at least 53 catalog messages, found ${sourceEntries.size}`,
+	);
 	const pseudoResource = new FluentResource(pseudoFtl);
 	const pseudoByKey = new Map(pseudoResource.body.map((e) => [e.id, e.value]));
 	for (const [id] of sourceEntries) {
 		const key = messageResourceKey(id);
 		assert.ok(pseudoByKey.has(key), `Missing pseudo entry for ${id}`);
 		const value = pseudoByKey.get(key);
-		if (VERBATIM_MESSAGE_IDS.has(id)) {
-			assert.equal(value, sourceEntries.get(id), `Verbatim message ${id} was mutated`);
-			continue;
-		}
 		const flattened =
 			typeof value === "string"
 				? value
@@ -697,6 +700,7 @@ async function runStrictChecks(worker, sourceEntries, metaInfo) {
 	let journalAndroidHtml = "";
 	let journalClaudeHtml = "";
 	let journalChromeOsHtml = "";
+	let journalUnknownHtml = "";
 	for (const uaKey of [...journalEligible, ...journalExcluded]) {
 		const html = await checkRoute(
 			`go:/j:${uaKey}`,
@@ -709,10 +713,13 @@ async function runStrictChecks(worker, sourceEntries, metaInfo) {
 		} else {
 			assert.ok(!html.includes('id="auto-open"'), `go:/j:${uaKey} should omit #auto-open`);
 		}
+		assert.ok(html.includes('<section id="missing" hidden>'), `go:/j:${uaKey} #missing must start hidden`);
+		assert.ok(html.includes('<noscript><section id="nojs">'), `go:/j:${uaKey} missing <noscript> state`);
 		if (uaKey === "linuxChrome") journalSchemeHtml = html;
 		if (uaKey === "android") journalAndroidHtml = html;
 		if (uaKey === "claudeDesktop") journalClaudeHtml = html;
 		if (uaKey === "chromeos") journalChromeOsHtml = html;
+		if (uaKey === "unknownEmpty") journalUnknownHtml = html;
 	}
 
 	const journalJs = await (await checkRoute("go:/j.js", "https://go.solstone.app/j.js")).text();
@@ -806,17 +813,24 @@ async function runStrictChecks(worker, sourceEntries, metaInfo) {
 	assertOnlyAllowlistedRuns(jCopyFallback.copied.textContent, allowPhrases, "j.js:copy-fallback:status");
 	scenarioCount += 1;
 
-	// /j.js runtime transitions: ChromeOS (target="")
-	const jChromeOs = createFakeJournalDom(journalChromeOsHtml, { hash: `#${VALID_JOURNAL_TOKEN}` });
-	new Function("window", "document", "location", journalJs)(
-		jChromeOs.win,
-		jChromeOs.doc,
-		jChromeOs.location,
-	);
-	assert.equal(jChromeOs.ready.hidden, false);
-	assert.equal(jChromeOs.link, null);
-	assert.ok(!journalChromeOsHtml.includes('class="recovery"'), "go:/j:chromeos should not show recovery block when there is no open button");
-	scenarioCount += 1;
+	// /j.js runtime transitions: ChromeOS & empty/unknown UA (target="")
+	for (const [label, html] of [
+		["chromeos", journalChromeOsHtml],
+		["unknownEmpty", journalUnknownHtml],
+	]) {
+		const dom = createFakeJournalDom(html, { hash: `#${VALID_JOURNAL_TOKEN}` });
+		new Function("window", "document", "location", journalJs)(dom.win, dom.doc, dom.location);
+		assert.equal(dom.target, "", `go:/j:${label} must have empty data-target`);
+		assert.equal(dom.ready.hidden, false);
+		assert.equal(dom.link, null);
+		assert.ok(!html.includes('class="recovery"'), `go:/j:${label} must omit recovery block`);
+		assert.ok(html.includes('<section class="install">'), `go:/j:${label} must render open install section`);
+		assert.ok(
+			!html.includes(pseudoByKey.get(messageResourceKey("link.journal.installbody"))),
+			`go:/j:${label} must omit link.journal.installbody`,
+		);
+		scenarioCount += 1;
+	}
 
 	// /j-assets/*
 	for (const assetPath of [
@@ -910,70 +924,84 @@ async function runStrictChecks(worker, sourceEntries, metaInfo) {
 		assert.ok(body.includes("⟦"), `405:${url} body was not pseudo-localized: ${JSON.stringify(body)}`);
 	}
 
-	// Copy failure branches (execCommand false + throw + success->fail reset) checked when data-failed exists.
-	const hasCopyFailed = sourceEntries.has("link.journal.copyfailed");
-	if (hasCopyFailed) {
-		let shouldFail = false;
-		const jFailFalse = createFakeJournalDom(journalClaudeHtml, {
-			hash: `#${VALID_JOURNAL_TOKEN}`,
-			clipboard: {
-				writeText: async () => {
-					if (shouldFail) throw new Error("denied");
-				},
+	// Copy failure branches (execCommand false + throw + success->fail reset + pageshow reset)
+	let shouldFail = false;
+	const jFailFalse = createFakeJournalDom(journalClaudeHtml, {
+		hash: `#${VALID_JOURNAL_TOKEN}`,
+		clipboard: {
+			writeText: async () => {
+				if (shouldFail) throw new Error("denied");
 			},
-		});
-		jFailFalse.setExecCommand(() => false);
-		new Function("window", "document", "location", journalJs)(
-			jFailFalse.win,
-			jFailFalse.doc,
-			jFailFalse.location,
-		);
-		jFailFalse.clickCopy();
-		await flushMicrotasks();
-		const initialCopyLabel = jFailFalse.copy.textContent;
-		shouldFail = true;
-		jFailFalse.clickCopy();
-		await flushMicrotasks();
-		assert.equal(jFailFalse.removedAreas.length, 1, "copy-fail-false must remove textarea");
-		assert.notEqual(jFailFalse.copied.textContent, "", "copy-fail-false must show failure message");
-		assert.notEqual(jFailFalse.copy.textContent, initialCopyLabel, "copy-fail-false must reset copied button label");
-		assert.equal(
-			jFailFalse.copied.textContent,
-			jFailFalse.copied.getAttribute("data-failed"),
-			"copy-fail-false must show data-failed",
-		);
-		assertOnlyAllowlistedRuns(jFailFalse.copied.textContent, allowPhrases, "j.js:copy-fail-false");
+		},
+	});
+	const preClickLabel = jFailFalse.copy.textContent;
+	jFailFalse.setExecCommand(() => false);
+	new Function("window", "document", "location", journalJs)(
+		jFailFalse.win,
+		jFailFalse.doc,
+		jFailFalse.location,
+	);
+	jFailFalse.clickCopy();
+	await flushMicrotasks();
+	assert.equal(
+		jFailFalse.copy.textContent,
+		jFailFalse.copy.getAttribute("data-copied"),
+		"copy-ok must switch button to data-copied",
+	);
+	shouldFail = true;
+	jFailFalse.clickCopy();
+	await flushMicrotasks();
+	assert.equal(jFailFalse.removedAreas.length, 1, "copy-fail-false must remove textarea");
+	assert.equal(jFailFalse.copy.textContent, preClickLabel, "copy-fail-false must restore pre-click button label");
+	assert.equal(
+		jFailFalse.copied.textContent,
+		jFailFalse.copied.getAttribute("data-failed"),
+		"copy-fail-false must show data-failed",
+	);
+	assertOnlyAllowlistedRuns(jFailFalse.copy.textContent, allowPhrases, "j.js:copy-fail-false:button");
+	assertOnlyAllowlistedRuns(jFailFalse.copied.textContent, allowPhrases, "j.js:copy-fail-false:status");
+	jFailFalse.fire("pageshow");
+	assert.equal(jFailFalse.copy.textContent, preClickLabel, "pageshow must reset copy button");
+	assert.equal(jFailFalse.copied.textContent, "", "pageshow must clear copy status");
 
-		const jFailThrow = createFakeJournalDom(journalClaudeHtml, {
-			hash: `#${VALID_JOURNAL_TOKEN}`,
-			clipboard: {
-				writeText: async () => {
-					throw new Error("denied");
-				},
+	const jFailThrow = createFakeJournalDom(journalClaudeHtml, {
+		hash: `#${VALID_JOURNAL_TOKEN}`,
+		clipboard: {
+			writeText: async () => {
+				throw new Error("denied");
 			},
-		});
-		jFailThrow.setExecCommand(() => {
-			throw new Error("blocked");
-		});
-		new Function("window", "document", "location", journalJs)(
-			jFailThrow.win,
-			jFailThrow.doc,
-			jFailThrow.location,
-		);
-		jFailThrow.clickCopy();
-		await flushMicrotasks();
-		assert.equal(jFailThrow.removedAreas.length, 1, "copy-fail-throw must remove textarea");
-		assert.equal(
-			jFailThrow.copied.textContent,
-			jFailThrow.copied.getAttribute("data-failed"),
-			"copy-fail-throw must show data-failed",
-		);
-		assertOnlyAllowlistedRuns(jFailThrow.copied.textContent, allowPhrases, "j.js:copy-fail-throw");
-		scenarioCount += 2;
-	}
+		},
+	});
+	const preClickThrowLabel = jFailThrow.copy.textContent;
+	jFailThrow.setExecCommand(() => {
+		throw new Error("blocked");
+	});
+	new Function("window", "document", "location", journalJs)(
+		jFailThrow.win,
+		jFailThrow.doc,
+		jFailThrow.location,
+	);
+	jFailThrow.clickCopy();
+	await flushMicrotasks();
+	assert.equal(jFailThrow.removedAreas.length, 1, "copy-fail-throw must remove textarea");
+	assert.equal(jFailThrow.copy.textContent, preClickThrowLabel, "copy-fail-throw must keep pre-click button label");
+	assert.equal(
+		jFailThrow.copied.textContent,
+		jFailThrow.copied.getAttribute("data-failed"),
+		"copy-fail-throw must show data-failed",
+	);
+	assertOnlyAllowlistedRuns(jFailThrow.copy.textContent, allowPhrases, "j.js:copy-fail-throw:button");
+	assertOnlyAllowlistedRuns(jFailThrow.copied.textContent, allowPhrases, "j.js:copy-fail-throw:status");
+	scenarioCount += 2;
 
+	const EXPECTED_SCENARIOS = 63;
+	assert.equal(
+		scenarioCount,
+		EXPECTED_SCENARIOS,
+		`Scenario count mismatch: expected ${EXPECTED_SCENARIOS}, got ${scenarioCount}`,
+	);
 	console.log(
-		`pseudo-locale: PASS (${scenarioCount} scenarios, ${sourceEntries.size} catalog messages, ${protectedLiterals.size} protected literals, ${VERBATIM_MESSAGE_IDS.size} verbatim keys)`,
+		`pseudo-locale: PASS (${scenarioCount} scenarios, ${sourceEntries.size} catalog messages, ${protectedLiterals.size} protected literals, 0 verbatim keys)`,
 	);
 }
 

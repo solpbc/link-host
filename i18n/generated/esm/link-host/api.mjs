@@ -209,6 +209,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "link.journal.nojs": {
+    resourceKey: "m6c696e6b2e6a6f75726e616c2e6e6f6a73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "link.journal.open": {
     resourceKey: "m6c696e6b2e6a6f75726e616c2e6f70656e",
     formatIntent: "text",

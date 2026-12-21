@@ -204,7 +204,7 @@ describe("journal copy handoff in Claude's built-in browser", () => {
 		expect(p.copied.textContent).toBe("paste");
 	});
 
-	it("resets the confirmation when a reused pane receives another link", async () => {
+	it("resets the confirmation when a reused pane receives another link or pageshow", async () => {
 		const written: string[] = [];
 		const p = copyPage("#_first", {
 			writeText: async (text) => {
@@ -220,6 +220,12 @@ describe("journal copy handoff in Claude's built-in browser", () => {
 		expect(p.copied.textContent).toBe("");
 		p.click();
 		await Promise.resolve();
+		await Promise.resolve();
+		expect(p.copy.textContent).toBe("done");
+		p.location.hash = "#_third";
+		p.event("pageshow");
+		expect(p.copy.textContent).toBe("label");
+		expect(p.copied.textContent).toBe("");
 		expect(written).toEqual([
 			"https://go.solstone.app/j#_first",
 			"https://go.solstone.app/j#_second",

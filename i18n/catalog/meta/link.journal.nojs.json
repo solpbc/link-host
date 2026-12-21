@@ -1,0 +1,16 @@
+{
+  "description": "Body shown on /j when JavaScript is disabled in the browser.",
+  "context": "Journal-link handoff page <noscript> fallback. The link token lives in the URL #fragment, which never reaches the server and requires client-side JavaScript to read.",
+  "surfaces": [
+    "link-host"
+  ],
+  "bundles": [
+    "link-host"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 140,
+  "source_revision": "b16a789d8a42b0953f90a145862c87f6ff532bccb8a3694afd5f7aad1da010d3",
+  "risk": "routine",
+  "auto_merge": true
+}
