@@ -20,9 +20,9 @@ link.pair.finishpairinggosolstoneapp = పెయిరింగ్ పూర్�
 
 link.pair.finishpairingyourphonewithyourjournal = మీ ఫోన్‌కు, మీ జర్నల్‌కు మధ్య పెయిరింగ్‌ను పూర్తి చేయండి.
 
-link.pair.getsolstoneforandroid = android కోసం solstone పొందండి
+link.pair.getsolstoneforandroid = android కోసం solstone యాప్ పొందండి
 
-link.pair.getsolstoneforiphone = iphone కోసం solstone పొందండి
+link.pair.getsolstoneforiphone = iphone కోసం solstone యాప్ పొందండి
 
 link.pair.onlinuxyoucanalsosaveitas = linux‌లో, లింక్‌ను { $filename } పేరుతో సేవ్ చేసి ఇలా రన్ చేయవచ్చు:
 
@@ -97,3 +97,7 @@ link.garmin.cta = android కోసం solstone యాప్‌ను పొం�
 link.garmin.cta.iphone = iphone కోసం solstone యాప్‌ను పొందండి
 
 link.pair.confirmnote = మీ జర్నల్ మార్క్‌ను నిర్ధారించమని సెటప్ అడిగితే, యాప్‌ను మళ్ళీ స్టార్ట్ చేసే ముందు { $confirm } రన్ చేయండి.
+
+link.journal.copyfailed = ఈ లింక్‌ను కాపీ చేయడం సాధ్యం కాలేదు. మీ చాట్ నుండి పూర్తి లింక్‌ను కాపీ చేసి మీ సాధారణ బ్రౌజర్‌లో ఉంచండి.
+link.journal.nojs = మీ జర్నల్ లింక్ తెరవడానికి ఈ పేజీకి JavaScript అవసరం. దాన్ని ఆన్ చేసి మళ్ళీ లోడ్ చేయండి, లేదా లింక్‌ను మరో బ్రౌజర్‌లో తెరవండి.
+link.journal.unsupportedbody = solstone యాప్ ఉన్న ఫోన్, టాబ్లెట్ లేదా కంప్యూటర్‌లో ఈ లింక్ తెరవండి.

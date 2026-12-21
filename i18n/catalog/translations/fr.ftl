@@ -70,9 +70,9 @@ link.pair.finishpairinggosolstoneapp = terminer l’association · { $host }
 
 link.pair.finishpairingyourphonewithyourjournal = termine l’association de ton téléphone à ton journal.
 
-link.pair.getsolstoneforandroid = télécharger solstone pour android
+link.pair.getsolstoneforandroid = télécharger l’app solstone pour android
 
-link.pair.getsolstoneforiphone = télécharger solstone pour iphone
+link.pair.getsolstoneforiphone = télécharger l’app solstone pour iphone
 
 link.pair.onlinuxyoucanalsosaveitas = sur linux, tu peux aussi enregistrer le lien sous le nom { $filename }, puis exécuter :
 
@@ -97,3 +97,7 @@ link.pair.thispagesaddressisyourpairinglink = l’adresse de cette page est ton 
 link.pair.youopenedapairinglinkbutsolstonemobile = tu as ouvert un lien d’association, mais l’app solstone manque. installe-la pour terminer.
 
 link.pair.confirmnote = si la configuration initiale te demande de confirmer la marque de ton journal, exécute { $confirm } avant de relancer l’app.
+
+link.journal.copyfailed = impossible de copier ce lien. copie le lien complet depuis ta discussion dans ton navigateur habituel.
+link.journal.nojs = cette page a besoin de JavaScript pour ouvrir le lien vers ton journal. active-le et recharge la page, ou ouvre le lien dans un autre navigateur.
+link.journal.unsupportedbody = ouvre ce lien sur un téléphone, une tablette ou un ordinateur avec l’app solstone.

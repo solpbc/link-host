@@ -20,9 +20,9 @@ link.pair.finishpairinggosolstoneapp = terminar la vinculación · { $host }
 
 link.pair.finishpairingyourphonewithyourjournal = termina de vincular tu teléfono con tu diario.
 
-link.pair.getsolstoneforandroid = obtener solstone para android
+link.pair.getsolstoneforandroid = obtener la app de solstone para android
 
-link.pair.getsolstoneforiphone = obtener solstone para iphone
+link.pair.getsolstoneforiphone = obtener la app de solstone para iphone
 
 link.pair.onlinuxyoucanalsosaveitas = en linux, también puedes guardar el enlace como { $filename } y ejecutar:
 
@@ -97,3 +97,7 @@ link.garmin.cta = obtener la app de solstone para android
 link.garmin.cta.iphone = obtener la app de solstone para iphone
 
 link.pair.confirmnote = si la configuración inicial te pide confirmar la marca de tu diario, ejecuta { $confirm } antes de volver a iniciar la app.
+
+link.journal.copyfailed = no se pudo copiar este enlace. copia el enlace completo de tu chat y pégalo en tu navegador habitual.
+link.journal.nojs = esta página necesita JavaScript para abrir el enlace de tu diario. actívalo y vuelve a cargar la página, o abre el enlace en otro navegador.
+link.journal.unsupportedbody = abre este enlace en un teléfono, una tablet o una computadora con la app de solstone.

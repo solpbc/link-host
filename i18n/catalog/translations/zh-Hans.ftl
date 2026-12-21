@@ -70,9 +70,9 @@ link.pair.finishpairinggosolstoneapp = 完成配对 · { $host }
 
 link.pair.finishpairingyourphonewithyourjournal = 完成手机和你的 journal 之间的配对。
 
-link.pair.getsolstoneforandroid = 获取 android 版 solstone
+link.pair.getsolstoneforandroid = 获取用于 android 的 solstone 应用
 
-link.pair.getsolstoneforiphone = 获取 iphone 版 solstone
+link.pair.getsolstoneforiphone = 获取用于 iphone 的 solstone 应用
 
 link.pair.onlinuxyoucanalsosaveitas = 在 linux 上，你也可以把链接保存为 { $filename }，然后运行：
 
@@ -97,3 +97,7 @@ link.pair.thispagesaddressisyourpairinglink = 此页面的地址就是你的配�
 link.pair.youopenedapairinglinkbutsolstonemobile = 你打开了一个配对链接，但还没有安装 solstone 应用。安装后即可完成。
 
 link.pair.confirmnote = 如果首次设置要求你确认你的 journal 标记，在再次启动应用前运行 { $confirm }。
+
+link.journal.copyfailed = 无法复制此链接。将聊天中的完整链接复制到你常用的浏览器中。
+link.journal.nojs = 此页面需要 JavaScript 才能打开你的 journal 链接。打开 JavaScript 后重新加载，或在另一个浏览器中打开该链接。
+link.journal.unsupportedbody = 在装有 solstone 应用的手机、平板电脑或电脑上打开此链接。

@@ -70,9 +70,9 @@ link.pair.finishpairinggosolstoneapp = တွဲချိတ်ခြင်း �
 
 link.pair.finishpairingyourphonewithyourjournal = ဖုန်းနှင့် ဂျာနယ် တွဲချိတ်ခြင်း အပြီးသတ်ပါ။
 
-link.pair.getsolstoneforandroid = android အတွက် solstone ရယူပါ
+link.pair.getsolstoneforandroid = android အတွက် solstone အက်ပ်ကို ရယူပါ
 
-link.pair.getsolstoneforiphone = iphone အတွက် solstone ရယူပါ
+link.pair.getsolstoneforiphone = iphone အတွက် solstone အက်ပ်ကို ရယူပါ
 
 link.pair.onlinuxyoucanalsosaveitas = linux တွင် လင့်ခ်ကို { $filename } အဖြစ်လည်း သိမ်းဆည်းပြီး အောက်ပါကွန်မန်းကို လုပ်ဆောင်နိုင်သည်:
 
@@ -97,3 +97,7 @@ link.pair.thispagesaddressisyourpairinglink = ဤစာမျက်နှာ၏ 
 link.pair.youopenedapairinglinkbutsolstonemobile = တွဲချိတ်လင့်ခ်ကို ဖွင့်ထားသော်လည်း solstone အက်ပ် မရှိသေးပါ။ အပြီးသတ်ရန် အက်ပ်ကို ထည့်သွင်းပါ။
 
 link.pair.confirmnote = ကနဦး စီစဉ်သတ်မှတ်မှုက သင့်ဂျာနယ်အမှတ်အသားကို အတည်ပြုရန် တောင်းဆိုပါက အက်ပ်ကို ပြန်မစတင်မီ { $confirm } ကို လုပ်ဆောင်ပါ။
+
+link.journal.copyfailed = ဤလင့်ခ်ကို ကူးယူမရပါ။ စကားပြောခန်းမှ လင့်ခ်အပြည့်အစုံကို ပုံမှန်သုံးသည့် ဘရောက်ဇာထဲသို့ ကူးထည့်ပါ။
+link.journal.nojs = သင့်ဂျာနယ်လင့်ခ်ကို ဖွင့်ရန် ဤစာမျက်နှာသည် JavaScript လိုအပ်သည်။ ၎င်းကို ဖွင့်ပြီး စာမျက်နှာကို ပြန်ဖွင့်ပါ၊ သို့မဟုတ် အခြားဘရောက်ဇာတွင် လင့်ခ်ကို ဖွင့်ပါ။
+link.journal.unsupportedbody = ဤလင့်ခ်ကို solstone အက်ပ် ရှိသည့် ဖုန်း၊ တက်ဘလက် သို့မဟုတ် ကွန်ပျူတာတွင် ဖွင့်ပါ။

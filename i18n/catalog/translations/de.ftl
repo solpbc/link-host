@@ -70,9 +70,9 @@ link.pair.finishpairinggosolstoneapp = Kopplung abschließen · { $host }
 
 link.pair.finishpairingyourphonewithyourjournal = schließe die Kopplung deines Telefons mit deinem Journal ab.
 
-link.pair.getsolstoneforandroid = solstone für Android holen
+link.pair.getsolstoneforandroid = solstone-App für Android holen
 
-link.pair.getsolstoneforiphone = solstone für iPhone holen
+link.pair.getsolstoneforiphone = solstone-App für iPhone holen
 
 link.pair.onlinuxyoucanalsosaveitas = unter Linux kannst du den Link auch als { $filename } speichern und diesen Befehl ausführen:
 
@@ -97,3 +97,7 @@ link.pair.thispagesaddressisyourpairinglink = die Adresse dieser Seite ist dein 
 link.pair.youopenedapairinglinkbutsolstonemobile = du hast einen Kopplungslink geöffnet, aber die solstone-App ist noch nicht installiert. Installiere sie, um abzuschließen.
 
 link.pair.confirmnote = wenn die Ersteinrichtung dich auffordert, die mark deines Journals zu bestätigen, führe { $confirm } aus, bevor du die App wieder startest.
+
+link.journal.copyfailed = dieser Link konnte nicht kopiert werden. kopiere den vollständigen Link aus deinem Chat in deinen gewohnten Browser.
+link.journal.nojs = diese Seite braucht JavaScript, um deinen Journal-Link zu öffnen. schalte es ein und lade neu, oder öffne den Link in einem anderen Browser.
+link.journal.unsupportedbody = öffne diesen Link auf einem Telefon, Tablet oder Computer mit der solstone-App.

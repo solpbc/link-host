@@ -70,9 +70,9 @@ link.pair.finishpairinggosolstoneapp = जोड़ी बनाना पूर
 
 link.pair.finishpairingyourphonewithyourjournal = अपने फ़ोन की अपने जर्नल से जोड़ी बनाना पूरा करें।
 
-link.pair.getsolstoneforandroid = Android के लिए solstone पाएँ
+link.pair.getsolstoneforandroid = Android के लिए solstone ऐप पाएँ
 
-link.pair.getsolstoneforiphone = iPhone के लिए solstone पाएँ
+link.pair.getsolstoneforiphone = iPhone के लिए solstone ऐप पाएँ
 
 link.pair.onlinuxyoucanalsosaveitas = Linux पर एक और तरीका है: लिंक को { $filename } नाम से सहेजें और यह कमांड चलाएँ:
 
@@ -97,3 +97,7 @@ link.pair.thispagesaddressisyourpairinglink = इस पेज का पता 
 link.pair.youopenedapairinglinkbutsolstonemobile = आपने जोड़ी बनाने का लिंक खोला है, लेकिन solstone ऐप अभी इंस्टॉल नहीं है। जोड़ी बनाने के लिए इसे इंस्टॉल करें।
 
 link.pair.confirmnote = अगर सेटअप आपसे अपने जर्नल के निशान की पुष्टि करने के लिए कहे, तो ऐप फिर से शुरू करने से पहले { $confirm } चलाएँ।
+
+link.journal.copyfailed = यह लिंक कॉपी नहीं हो सका। अपनी चैट से पूरा लिंक कॉपी करके अपने सामान्य ब्राउज़र में खोलें।
+link.journal.nojs = आपका जर्नल लिंक खोलने के लिए इस पेज को JavaScript की ज़रूरत है। इसे चालू करके पेज फिर लोड करें, या लिंक किसी दूसरे ब्राउज़र में खोलें।
+link.journal.unsupportedbody = यह लिंक solstone ऐप वाले फ़ोन, टैबलेट या कंप्यूटर पर खोलें।

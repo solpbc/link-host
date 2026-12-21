@@ -70,9 +70,9 @@ link.pair.finishpairinggosolstoneapp = จับคู่ให้เสร็�
 
 link.pair.finishpairingyourphonewithyourjournal = จับคู่โทรศัพท์กับ journal ของคุณให้เสร็จ
 
-link.pair.getsolstoneforandroid = ดาวน์โหลด solstone สำหรับ android
+link.pair.getsolstoneforandroid = ดาวน์โหลดแอป solstone สำหรับ android
 
-link.pair.getsolstoneforiphone = ดาวน์โหลด solstone สำหรับ iphone
+link.pair.getsolstoneforiphone = ดาวน์โหลดแอป solstone สำหรับ iphone
 
 link.pair.onlinuxyoucanalsosaveitas = บน linux คุณจะบันทึกลิงก์เป็น { $filename } แล้วรันคำสั่งนี้ก็ได้:
 
@@ -97,3 +97,7 @@ link.pair.thispagesaddressisyourpairinglink = ที่อยู่ของห�
 link.pair.youopenedapairinglinkbutsolstonemobile = คุณเปิดลิงก์จับคู่แล้ว แต่ยังไม่ได้ติดตั้งแอป solstone ติดตั้งแอปเพื่อจับคู่ให้เสร็จ
 
 link.pair.confirmnote = หากขั้นตอนการตั้งค่าขอให้คุณยืนยันเครื่องหมายของ journal ของคุณ ให้เรียกใช้ { $confirm } ก่อนเปิดแอปอีกครั้ง
+
+link.journal.copyfailed = คัดลอกลิงก์นี้ไม่ได้ คัดลอกลิงก์เต็มจากแชตของคุณไปวางในเบราว์เซอร์ที่ใช้ประจำ
+link.journal.nojs = หน้านี้ต้องใช้ JavaScript เพื่อเปิดลิงก์ journal ของคุณ เปิดใช้งานแล้วโหลดหน้าใหม่ หรือเปิดลิงก์ในเบราว์เซอร์อื่น
+link.journal.unsupportedbody = เปิดลิงก์นี้บนโทรศัพท์ แท็บเล็ต หรือคอมพิวเตอร์ที่มีแอป solstone
