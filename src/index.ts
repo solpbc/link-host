@@ -10,6 +10,10 @@
 //     GET  /.well-known/assetlinks.json             →  solstone assetlinks
 //     GET  /p                                       →  solstone install-fallback
 //     GET  /p.js                                    →  the desktop page's open-in-app script
+//     GET  /j                                       →  journal-link fallback
+//     GET  /j.js                                    →  journal-link handoff script
+//     GET  /j-assets/*                              →  vendored font and store badges
+//     GET  /garmin                                  →  Garmin watch companion fallback
 //   link.solpbc.org (extro surface):
 //     GET  /.well-known/apple-app-site-association  →  extro AASA
 //     GET  /x/sync                                  →  extro install-fallback

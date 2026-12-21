@@ -53,7 +53,7 @@ Future sol pbc apps add their own paths to the relevant host via a small PR.
   enrolls, issues a token, or carries tunnel bytes → `link.solstone.app`. Never
   cross handoff with relay.
 - **Status:** solstone AASA carries the iOS/iPadOS app
-  (`7QCG8V4M6H.app.solstone.swift`, claiming `/p`, `/j`, and `webcredentials`)
+  (`7QCG8V4M6H.app.solstone.swift`, claiming `/p`, `/j`, `/garmin`, and `webcredentials`)
   and the macOS app (`7QCG8V4M6H.app.solstone.observer`, claiming `/j` only; in
   AASA, `/p` and `webcredentials` stay on `app.solstone.swift`).
   extro AASA carries `7QCG8V4M6H.org.solpbc.extro`.
@@ -105,7 +105,7 @@ External API calls from the Worker: none.
 | `GET /j` | journal-link fallback page (HTML, strict CSP) |
 | `GET /j.js` | journal-link fragment validation and handoff script (explicit open, opt-in desktop auto-open, or copy in Claude's browser) |
 | `GET /j-assets/*` | vendored font and official store badges; unknown assets return `404` |
-| `GET /garmin` | static Garmin watch companion fallback page pointing to the Android listing (HTML, strict CSP, zero scripts) |
+| `GET /garmin` | static Garmin watch companion fallback page pointing to the App Store and Google Play listings (UA-ordered, HTML, strict CSP, zero scripts) |
 | `GET /` | bare host page (HTML, strict CSP, host-derived title/H1, `X-Robots-Tag: noindex`) |
 | `GET /robots.txt` | disallow `/p`, `/j`, `/garmin` and `/x`, allow `/` and `/.well-known/*` |
 | `GET /x/sync` | `404` |
@@ -221,7 +221,7 @@ certs are auto-provisioned by Cloudflare.
 |---|---|
 | `src/assetlinks.ts` | the Android package claim and the direct-release and Play App Signing certificate fingerprints |
 | `src/aasa.ts` | Apple Universal Links claims for `go.solstone.app` and `link.solpbc.org` |
-| `i18n/catalog/source/en-US.ftl` | all rendered English copy across `/p`, `/j`, `/x/sync`, and `/` (regenerated per [`i18n/README.md`](i18n/README.md)) |
+| `i18n/catalog/source/en-US.ftl` | all rendered English copy across `/p`, `/j`, `/garmin`, `/x/sync`, and `/` (regenerated per [`i18n/README.md`](i18n/README.md)) |
 | `src/landing.ts`, `src/journal.ts`, `src/landing-extro.ts`, `src/index-page.ts` | HTML structure, styles, store URLs, and same-origin handoff scripts |
 
 All edits flow PR → manual deploy.

@@ -31,10 +31,21 @@ export function renderJournal(userAgent: string, locale: string = SOURCE_LOCALE)
 	const handoff = pane
 		? `<p class="intro">${t("link.journal.panebody", locale)}</p>
 <button class="primary" id="copy-link" type="button" data-copied="${t("link.journal.copied", locale)}">${t("link.journal.copylink", locale)}</button>
-<p class="copied" id="copied" role="status" data-text="${t("link.journal.pastehint", locale)}"></p>`
-		: `<p class="intro">${t("link.journal.body", locale)}</p>
+<p class="copied" id="copied" role="status" data-text="${t("link.journal.pastehint", locale)}" data-failed="${t("link.journal.copyfailed", locale)}"></p>`
+		: target === ""
+			? `<p class="intro">${t("link.journal.unsupportedbody", locale)}</p>`
+			: `<p class="intro">${t("link.journal.body", locale)}</p>
 <a class="primary" id="open-app">${t("link.journal.open", locale)}</a>${autoOpenControl}
 <section class="recovery"><h2>${t("link.journal.fallbacktitle", locale)}</h2><p>${t("link.journal.fallbackbody", locale)}</p></section>`;
+	const installContent = `${target === "" ? "" : `<p>${t("link.journal.installbody", locale)}</p>\n`}<div class="badges">
+<a href="https://apps.apple.com/app/id6776850664"><img src="/j-assets/badge-app-store.svg" alt="${t("link.journal.applebadge", locale)}" height="40"></a>
+<a href="https://play.google.com/store/apps/details?id=app.solstone.observer.phone"><img src="/j-assets/badge-google-play.png" alt="${t("link.journal.googlebadge", locale)}" height="40"></a>
+</div><a class="install-link" href="https://solstone.app/install">${t("link.journal.installdesktop", locale)}</a>
+<p class="attribution">${t("link.journal.attribution", locale)}</p>`;
+	const installSection =
+		target === ""
+			? `<section class="install"><h2>${t("link.journal.installtitle", locale)}</h2>${installContent}</section>`
+			: `<details><summary>${t("link.journal.installtitle", locale)}</summary>${installContent}</details>`;
 	return `<!doctype html>
 <html lang="${htmlLang(locale)}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -50,8 +61,8 @@ h2,summary{font-size:16px;font-weight:600;line-height:1.5}h2{margin:0 0 6px}p{ma
 .intro{color:var(--ink-soft);font-size:17px;line-height:1.6;margin-bottom:28px}
 .primary{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 18px;border-radius:var(--radius-sm);background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;text-align:center}
 button.primary{width:100%;border:0;font:inherit;font-weight:600;cursor:pointer}.copied{margin:16px 0 0;color:var(--ink-soft)}.copied:empty{display:none}.primary:hover{opacity:.88}.auto-open{display:flex;align-items:center;gap:10px;min-height:44px;margin:14px 0 0;color:var(--ink-soft);font-size:15px;line-height:1.45;cursor:pointer}.auto-open input{width:18px;height:18px;margin:0;flex:0 0 auto;accent-color:var(--ink);cursor:pointer}.auto-open input:focus-visible{outline:3px solid var(--orange-ink);outline-offset:3px}.recovery{margin:32px 0 0}.recovery p{margin-bottom:0;color:var(--ink-soft)}
-details{margin-top:24px;padding-top:20px;border-top:1px solid var(--hairline)}summary{min-height:44px;padding:8px 0;cursor:pointer}
-details p{margin:10px 0 20px;color:var(--ink-soft)}a{color:inherit;text-underline-offset:3px}
+details,.install{margin-top:24px;padding-top:20px;border-top:1px solid var(--hairline)}summary{min-height:44px;padding:8px 0;cursor:pointer}
+details p,.install p{margin:10px 0 20px;color:var(--ink-soft)}a{color:inherit;text-underline-offset:3px}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--orange-ink);outline-offset:4px}
 .badges{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:18px 0 16px}.badges a{display:flex;align-items:center;min-height:48px}.badges img{height:40px;width:auto;max-width:100%}
 .install-link{display:inline-block;min-height:44px;padding:8px 0}.attribution{font-size:12px;line-height:1.6;margin-top:20px}
@@ -62,12 +73,7 @@ footer{font-size:12px;margin-top:48px;color:var(--ink-soft)}
 <main data-target="${target}">
 <section id="ready" hidden>
 <h1>${t("link.journal.title", locale)}</h1>${handoff}
-<details><summary>${t("link.journal.installtitle", locale)}</summary><p>${t("link.journal.installbody", locale)}</p>
-<div class="badges">
-<a href="https://apps.apple.com/app/id6776850664"><img src="/j-assets/badge-app-store.svg" alt="${t("link.journal.applebadge", locale)}" height="40"></a>
-<a href="https://play.google.com/store/apps/details?id=app.solstone.observer.phone"><img src="/j-assets/badge-google-play.png" alt="${t("link.journal.googlebadge", locale)}" height="40"></a>
-</div><a class="install-link" href="https://solstone.app/install">${t("link.journal.installdesktop", locale)}</a>
-<p class="attribution">${t("link.journal.attribution", locale)}</p></details>
+${installSection}
 </section>
 <section id="missing"><h1>${t("link.journal.missing", locale)}</h1><p>${t("link.journal.copyagain", locale)}</p></section>
 <section id="invalid" hidden><h1>${t("link.journal.invalid", locale)}</h1><p>${t("link.journal.copyagain", locale)}</p></section>
@@ -211,13 +217,26 @@ export const JOURNAL_SCRIPT = `(function () {
 				copy.textContent = copy.getAttribute("data-copied");
 				copied.textContent = copied.getAttribute("data-text");
 			}
+			function fail() {
+				copy.textContent = copyLabel;
+				var msg = copied.getAttribute("data-failed");
+				if (msg) copied.textContent = msg;
+			}
 			function fallback() {
 				var area = document.createElement("textarea");
+				var ok = false;
 				area.value = full;
 				document.body.appendChild(area);
 				area.select();
-				if (document.execCommand("copy")) done();
-				area.remove();
+				try {
+					ok = Boolean(document.execCommand("copy"));
+				} catch (e) {
+					ok = false;
+				} finally {
+					area.remove();
+				}
+				if (ok) done();
+				else fail();
 			}
 			var clipboard = window.navigator && window.navigator.clipboard;
 			if (clipboard && clipboard.writeText) clipboard.writeText(full).then(done, fallback);

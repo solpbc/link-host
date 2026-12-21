@@ -13,6 +13,7 @@
     "lint": "biome check src/",
     "format": "biome format --write src/",
     "test": "vitest run && node --test scripts/check-catalog-bytes.mjs",
+    "pseudo-locale": "node scripts/pseudo-locale.mjs --strict",
     "ci": "npm run typecheck && npm run lint && npm run test"
   },
   "devDependencies": {

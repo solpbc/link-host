@@ -1,0 +1,16 @@
+{
+  "description": "Body line shown on devices without a supported solstone app target (for example ChromeOS or an unrecognized user agent).",
+  "context": "Journal-link handoff page when no app-opening button is rendered on this browser or device; install links appear open below it.",
+  "surfaces": [
+    "link-host"
+  ],
+  "bundles": [
+    "link-host"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 96,
+  "source_revision": "2e493aaea0a323fde6b4db4a329d1d839bd13c279f0dec9faeb2f03886d894e5",
+  "risk": "routine",
+  "auto_merge": true
+}

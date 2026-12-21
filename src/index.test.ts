@@ -228,8 +228,21 @@ describe("link-host Worker", () => {
 		expect(pane).toMatch(
 			/<button class="primary" id="copy-link" type="button" data-copied="[^"]+">/,
 		);
-		expect(pane).toMatch(/<p class="copied" id="copied" role="status" data-text="[^"]+"><\/p>/);
+		expect(pane).toMatch(
+			/<p class="copied" id="copied" role="status" data-text="[^"]+" data-failed="[^"]+"><\/p>/,
+		);
 		expect(pane).not.toContain('id="open-app"');
+		const chromeos = await (
+			await get("https://go.solstone.app/j", {
+				headers: {
+					"User-Agent": "Mozilla/5.0 (X11; CrOS x86_64 16000.0.0) Chrome/157.0.0.0 Safari/537.36",
+				},
+			})
+		).text();
+		expect(chromeos).toContain('data-target=""');
+		expect(chromeos).not.toContain('id="open-app"');
+		expect(chromeos).not.toContain('class="recovery"');
+		expect(chromeos).toContain('<section class="install">');
 		const safari = await (
 			await get("https://go.solstone.app/j", {
 				headers: { "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 15_0) Safari/605.1.15" },
@@ -252,7 +265,7 @@ describe("link-host Worker", () => {
 		expect(desktop).toContain("solstone-linux setup &lt; pairing-link.txt");
 		expect(desktop).toContain("run solstone-linux confirm before starting the app again.");
 		expect(desktop.indexOf("solstone app on this computer")).toBeLessThan(
-			desktop.indexOf("get solstone for iphone"),
+			desktop.indexOf("cta-ios"),
 		);
 		const phone = await (
 			await get("https://go.solstone.app/p", {

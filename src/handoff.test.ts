@@ -129,7 +129,8 @@ function copyPage(hash: string, clipboard?: { writeText(text: string): Promise<v
 	};
 	const copied = {
 		textContent: "",
-		getAttribute: (key: string) => (key === "data-text" ? "paste" : null),
+		getAttribute: (key: string) =>
+			key === "data-text" ? "paste" : key === "data-failed" ? "failed" : null,
 	};
 	const section = () => ({ hidden: false, querySelector: () => ({ textContent: "heading" }) });
 	const elements: Record<string, unknown> = {
@@ -145,9 +146,23 @@ function copyPage(hash: string, clipboard?: { writeText(text: string): Promise<v
 		pathname: "/j",
 		search: "?utm_source=x",
 	};
+	const created: Array<{ value: string; removed: boolean }> = [];
+	let execImpl: () => boolean = () => false;
 	const document = {
 		title: "",
-		body: { appendChild: () => undefined },
+		body: { appendChild: (el: { value: string; removed: boolean }) => created.push(el) },
+		createElement: () => {
+			const el = {
+				value: "",
+				removed: false,
+				select: () => undefined,
+				remove: () => {
+					el.removed = true;
+				},
+			};
+			return el;
+		},
+		execCommand: () => execImpl(),
 		getElementById: (id: string) => elements[id],
 		querySelector: () => ({ getAttribute: () => "copy" }),
 	};
@@ -164,6 +179,10 @@ function copyPage(hash: string, clipboard?: { writeText(text: string): Promise<v
 		copied,
 		location,
 		elements,
+		created,
+		setExecCommand: (fn: () => boolean) => {
+			execImpl = fn;
+		},
 		click: () => onCopy?.(),
 		event: (n: string) => listeners.get(n)?.(),
 	};
@@ -217,6 +236,61 @@ describe("journal copy handoff in Claude's built-in browser", () => {
 		p.click();
 		expect(written).toEqual([]);
 		expect((p.elements.ready as { hidden: boolean }).hidden).toBe(true);
+	});
+
+	it("reports copy failure and removes the fallback textarea when execCommand returns false", async () => {
+		const p = copyPage("#_tok~123456", {
+			writeText: async () => {
+				throw new Error("denied");
+			},
+		});
+		p.setExecCommand(() => false);
+		p.click();
+		await Promise.resolve();
+		await Promise.resolve();
+		expect(p.created).toHaveLength(1);
+		expect(p.created[0].removed).toBe(true);
+		expect(p.copy.textContent).toBe("label");
+		expect(p.copied.textContent).toBe("failed");
+	});
+
+	it("reports copy failure and removes the fallback textarea when execCommand throws", async () => {
+		const p = copyPage("#_tok~123456", {
+			writeText: async () => {
+				throw new Error("denied");
+			},
+		});
+		p.setExecCommand(() => {
+			throw new Error("blocked");
+		});
+		p.click();
+		await Promise.resolve();
+		await Promise.resolve();
+		expect(p.created).toHaveLength(1);
+		expect(p.created[0].removed).toBe(true);
+		expect(p.copy.textContent).toBe("label");
+		expect(p.copied.textContent).toBe("failed");
+	});
+
+	it("resets the copied button label if a later copy attempt fails", async () => {
+		let shouldFail = false;
+		const p = copyPage("#_tok~123456", {
+			writeText: async () => {
+				if (shouldFail) throw new Error("denied");
+			},
+		});
+		p.setExecCommand(() => false);
+		p.click();
+		await Promise.resolve();
+		await Promise.resolve();
+		expect(p.copy.textContent).toBe("done");
+		expect(p.copied.textContent).toBe("paste");
+		shouldFail = true;
+		p.click();
+		await Promise.resolve();
+		await Promise.resolve();
+		expect(p.copy.textContent).toBe("label");
+		expect(p.copied.textContent).toBe("failed");
 	});
 });
 

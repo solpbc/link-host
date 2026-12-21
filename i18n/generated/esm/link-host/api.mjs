@@ -143,6 +143,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "link.journal.copyfailed": {
+    resourceKey: "m6c696e6b2e6a6f75726e616c2e636f70796661696c6564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "link.journal.copylink": {
     resourceKey: "m6c696e6b2e6a6f75726e616c2e636f70796c696e6b",
     formatIntent: "text",
@@ -223,6 +229,12 @@ const MESSAGES = {
   },
   "link.journal.title": {
     resourceKey: "m6c696e6b2e6a6f75726e616c2e7469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "link.journal.unsupportedbody": {
+    resourceKey: "m6c696e6b2e6a6f75726e616c2e756e737570706f72746564626f6479",
     formatIntent: "text",
     arguments: [
     ],

@@ -1180,6 +1180,13 @@
       ]
     },
     {
+      "id": "link.journal.copyfailed",
+      "source": "e9003bd647bdca7f65527c6ab4b955cd928ae29a4ee3fd2f0e90a5ded17572d9",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "link.journal.copylink",
       "source": "246dd7c326bc6a55f009bbd2b0005318dad2835ad577b4594d38b73fdc20f9a9",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -2048,6 +2055,13 @@
       ]
     },
     {
+      "id": "link.journal.unsupportedbody",
+      "source": "2e493aaea0a323fde6b4db4a329d1d839bd13c279f0dec9faeb2f03886d894e5",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "link.pair.confirmnote",
       "source": "ec6b9b8a5cf092df95474991dba8479b5f5b63faf633194560e052a91e308851",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -2297,7 +2311,7 @@
     },
     {
       "id": "link.pair.getsolstoneforandroid",
-      "source": "392a09efe8700b5aed63405b63178b9e372e5c578a0c1b17c51ac8fc85a93d6f",
+      "source": "7e98ba008ccc7d0453abcaf8ec9f09889fe12a97faaddd2b7f7f7e09da26f8de",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -2359,7 +2373,7 @@
     },
     {
       "id": "link.pair.getsolstoneforiphone",
-      "source": "e6ce9ea11d7e02799a4af8bdf77963bec659ddae0c6fd538717613a321651152",
+      "source": "892f4f6703e0229e0226bcb3b1c9b36229fd79f94b6df12ec8a8509fa3b3a608",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [

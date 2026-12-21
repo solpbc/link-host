@@ -9,8 +9,8 @@ link.http.notfound = not found
 link.pair.donthavethesolstoneapponthis = don't have the solstone app on this computer yet?
 link.pair.finishpairinggosolstoneapp = finish pairing · { $host }
 link.pair.finishpairingyourphonewithyourjournal = finish pairing your phone with your journal.
-link.pair.getsolstoneforandroid = get solstone for android
-link.pair.getsolstoneforiphone = get solstone for iphone
+link.pair.getsolstoneforandroid = get the solstone app for android
+link.pair.getsolstoneforiphone = get the solstone app for iphone
 link.pair.onlinuxyoucanalsosaveitas = on linux, you can also save the link as { $filename } and run:
 link.pair.openinthesolstoneapp = open in the solstone app
 link.pair.orpasteitinyourself = or paste it in yourself:
@@ -41,7 +41,11 @@ link.journal.copylink = copy link
 
 link.journal.copied = copied
 
+link.journal.copyfailed = couldn't copy this link. copy the full link from your chat into your usual browser.
+
 link.journal.pastehint = now paste it into your usual browser's address bar.
+
+link.journal.unsupportedbody = open this link on a phone, tablet, or computer with the solstone app.
 
 link.journal.installtitle = need the solstone app?
 

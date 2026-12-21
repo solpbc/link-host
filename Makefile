@@ -4,7 +4,7 @@
 # exposes them under the conventional `make <target>` shape that sol pbc's
 # tooling (build agents, install playbooks) expects across repos.
 
-.PHONY: install typecheck lint test ci deploy dev i18n-dev
+.PHONY: install typecheck lint test pseudo-locale ci deploy dev i18n-dev
 
 install:
 	npm ci --ignore-scripts --no-audit --no-fund
@@ -17,6 +17,9 @@ lint:
 
 test:
 	npm run test
+
+pseudo-locale:
+	npm run pseudo-locale
 
 ci:
 	npm run ci

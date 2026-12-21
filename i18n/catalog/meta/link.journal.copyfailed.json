@@ -1,0 +1,16 @@
+{
+  "description": "Status line when copying the link inside Claude's built-in browser fails.",
+  "context": "Journal-link handoff page, shown only inside Claude's built-in browser pane, which can't open the solstone app; shown if both clipboard write methods fail.",
+  "surfaces": [
+    "link-host"
+  ],
+  "bundles": [
+    "link-host"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "e9003bd647bdca7f65527c6ab4b955cd928ae29a4ee3fd2f0e90a5ded17572d9",
+  "risk": "routine",
+  "auto_merge": true
+}

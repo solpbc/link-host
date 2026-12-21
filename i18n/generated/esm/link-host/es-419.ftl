@@ -36,6 +36,8 @@ m6c696e6b2e6a6f75726e616c2e636f70696564 = copiado
 
 m6c696e6b2e6a6f75726e616c2e636f7079616761696e = copia el enlace completo de tu chat y ábrelo de nuevo.
 
+m6c696e6b2e6a6f75726e616c2e636f70796661696c6564 = couldn't copy this link. copy the full link from your chat into your usual browser.
+
 m6c696e6b2e6a6f75726e616c2e636f70796c696e6b = copiar enlace
 
 m6c696e6b2e6a6f75726e616c2e66616c6c6261636b626f6479 = copia el enlace completo de tu chat, pégalo en tu navegador habitual y vuelve a intentarlo.
@@ -64,6 +66,8 @@ m6c696e6b2e6a6f75726e616c2e706173746568696e74 = ahora pégalo en la barra de dir
 
 m6c696e6b2e6a6f75726e616c2e7469746c65 = abre tu diario
 
+m6c696e6b2e6a6f75726e616c2e756e737570706f72746564626f6479 = open this link on a phone, tablet, or computer with the solstone app.
+
 m6c696e6b2e706169722e636f6e6669726d6e6f7465 = si la configuración inicial te pide confirmar la marca de tu diario, ejecuta { "solstone-linux confirm" } antes de volver a iniciar la app.
 
 m6c696e6b2e706169722e646f6e7468617665746865736f6c73746f6e656170706f6e74686973 = ¿todavía no tienes la app de solstone en esta computadora?
@@ -72,9 +76,9 @@ m6c696e6b2e706169722e66696e69736870616972696e67676f736f6c73746f6e65617070 = term
 
 m6c696e6b2e706169722e66696e69736870616972696e67796f757270686f6e6577697468796f75726a6f75726e616c = termina de vincular tu teléfono con tu diario.
 
-m6c696e6b2e706169722e676574736f6c73746f6e65666f72616e64726f6964 = obtener solstone para android
+m6c696e6b2e706169722e676574736f6c73746f6e65666f72616e64726f6964 = get the solstone app for android
 
-m6c696e6b2e706169722e676574736f6c73746f6e65666f726970686f6e65 = obtener solstone para iphone
+m6c696e6b2e706169722e676574736f6c73746f6e65666f726970686f6e65 = get the solstone app for iphone
 
 m6c696e6b2e706169722e6f6e6c696e7578796f7563616e616c736f7361766569746173 = en linux, también puedes guardar el enlace como { "pairing-link.txt" } y ejecutar:
 
