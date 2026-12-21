@@ -36,7 +36,7 @@ m6c696e6b2e6a6f75726e616c2e636f70696564 = คัดลอกแล้ว
 
 m6c696e6b2e6a6f75726e616c2e636f7079616761696e = คัดลอกลิงก์แบบเต็มจากแชตแล้วเปิดอีกครั้ง
 
-m6c696e6b2e6a6f75726e616c2e636f70796661696c6564 = couldn't copy this link. copy the full link from your chat into your usual browser.
+m6c696e6b2e6a6f75726e616c2e636f70796661696c6564 = คัดลอกลิงก์นี้ไม่ได้ คัดลอกลิงก์เต็มจากแชตของคุณไปวางในเบราว์เซอร์ที่ใช้ประจำ
 
 m6c696e6b2e6a6f75726e616c2e636f70796c696e6b = คัดลอกลิงก์
 
@@ -58,7 +58,7 @@ m6c696e6b2e6a6f75726e616c2e696e76616c6964 = ลิงก์ journal นี้ใ
 
 m6c696e6b2e6a6f75726e616c2e6d697373696e67 = ลิงก์นี้ไม่สมบูรณ์
 
-m6c696e6b2e6a6f75726e616c2e6e6f6a73 = this page needs JavaScript to open your journal link. turn it on and reload, or open the link in another browser.
+m6c696e6b2e6a6f75726e616c2e6e6f6a73 = หน้านี้ต้องใช้ JavaScript เพื่อเปิดลิงก์ journal ของคุณ เปิดใช้งานแล้วโหลดหน้าใหม่ หรือเปิดลิงก์ในเบราว์เซอร์อื่น
 
 m6c696e6b2e6a6f75726e616c2e6f70656e = เปิดในแอป solstone
 
@@ -68,7 +68,7 @@ m6c696e6b2e6a6f75726e616c2e706173746568696e74 = วางลิงก์ใน�
 
 m6c696e6b2e6a6f75726e616c2e7469746c65 = เปิด journal ของคุณ
 
-m6c696e6b2e6a6f75726e616c2e756e737570706f72746564626f6479 = open this link on a phone, tablet, or computer with the solstone app.
+m6c696e6b2e6a6f75726e616c2e756e737570706f72746564626f6479 = เปิดลิงก์นี้บนโทรศัพท์ แท็บเล็ต หรือคอมพิวเตอร์ที่มีแอป solstone
 
 m6c696e6b2e706169722e636f6e6669726d6e6f7465 = หากขั้นตอนการตั้งค่าขอให้คุณยืนยันเครื่องหมายของ journal ของคุณ ให้เรียกใช้ { "solstone-linux confirm" } ก่อนเปิดแอปอีกครั้ง
 
@@ -78,9 +78,9 @@ m6c696e6b2e706169722e66696e69736870616972696e67676f736f6c73746f6e65617070 = จ�
 
 m6c696e6b2e706169722e66696e69736870616972696e67796f757270686f6e6577697468796f75726a6f75726e616c = จับคู่โทรศัพท์กับ journal ของคุณให้เสร็จ
 
-m6c696e6b2e706169722e676574736f6c73746f6e65666f72616e64726f6964 = get the solstone app for android
+m6c696e6b2e706169722e676574736f6c73746f6e65666f72616e64726f6964 = ดาวน์โหลดแอป solstone สำหรับ android
 
-m6c696e6b2e706169722e676574736f6c73746f6e65666f726970686f6e65 = get the solstone app for iphone
+m6c696e6b2e706169722e676574736f6c73746f6e65666f726970686f6e65 = ดาวน์โหลดแอป solstone สำหรับ iphone
 
 m6c696e6b2e706169722e6f6e6c696e7578796f7563616e616c736f7361766569746173 = บน linux คุณจะบันทึกลิงก์เป็น { "pairing-link.txt" } แล้วรันคำสั่งนี้ก็ได้:
 

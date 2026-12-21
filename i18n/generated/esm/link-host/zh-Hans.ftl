@@ -36,7 +36,7 @@ m6c696e6b2e6a6f75726e616c2e636f70696564 = 已复制
 
 m6c696e6b2e6a6f75726e616c2e636f7079616761696e = 从你的聊天里复制完整链接，然后再次打开。
 
-m6c696e6b2e6a6f75726e616c2e636f70796661696c6564 = couldn't copy this link. copy the full link from your chat into your usual browser.
+m6c696e6b2e6a6f75726e616c2e636f70796661696c6564 = 无法复制此链接。将聊天中的完整链接复制到你常用的浏览器中。
 
 m6c696e6b2e6a6f75726e616c2e636f70796c696e6b = 复制链接
 
@@ -58,7 +58,7 @@ m6c696e6b2e6a6f75726e616c2e696e76616c6964 = 此 journal 链接无效
 
 m6c696e6b2e6a6f75726e616c2e6d697373696e67 = 此链接不完整
 
-m6c696e6b2e6a6f75726e616c2e6e6f6a73 = this page needs JavaScript to open your journal link. turn it on and reload, or open the link in another browser.
+m6c696e6b2e6a6f75726e616c2e6e6f6a73 = 此页面需要 JavaScript 才能打开你的 journal 链接。打开 JavaScript 后重新加载，或在另一个浏览器中打开该链接。
 
 m6c696e6b2e6a6f75726e616c2e6f70656e = 在 solstone 应用中打开
 
@@ -68,7 +68,7 @@ m6c696e6b2e6a6f75726e616c2e706173746568696e74 = 现在把它粘贴到你常用�
 
 m6c696e6b2e6a6f75726e616c2e7469746c65 = 打开你的 journal
 
-m6c696e6b2e6a6f75726e616c2e756e737570706f72746564626f6479 = open this link on a phone, tablet, or computer with the solstone app.
+m6c696e6b2e6a6f75726e616c2e756e737570706f72746564626f6479 = 在装有 solstone 应用的手机、平板电脑或电脑上打开此链接。
 
 m6c696e6b2e706169722e636f6e6669726d6e6f7465 = 如果首次设置要求你确认你的 journal 标记，在再次启动应用前运行 { "solstone-linux confirm" }。
 
@@ -78,9 +78,9 @@ m6c696e6b2e706169722e66696e69736870616972696e67676f736f6c73746f6e65617070 = 完�
 
 m6c696e6b2e706169722e66696e69736870616972696e67796f757270686f6e6577697468796f75726a6f75726e616c = 完成手机和你的 journal 之间的配对。
 
-m6c696e6b2e706169722e676574736f6c73746f6e65666f72616e64726f6964 = get the solstone app for android
+m6c696e6b2e706169722e676574736f6c73746f6e65666f72616e64726f6964 = 获取用于 android 的 solstone 应用
 
-m6c696e6b2e706169722e676574736f6c73746f6e65666f726970686f6e65 = get the solstone app for iphone
+m6c696e6b2e706169722e676574736f6c73746f6e65666f726970686f6e65 = 获取用于 iphone 的 solstone 应用
 
 m6c696e6b2e706169722e6f6e6c696e7578796f7563616e616c736f7361766569746173 = 在 linux 上，你也可以把链接保存为 { "pairing-link.txt" }，然后运行：
 
