@@ -65,7 +65,7 @@
   "i18n/catalog/translations/te.ftl": "67bf66a6b4a5ce107dcedd139e271e160c78afc2f06ebc3c882293b599e53e8b",
   "i18n/catalog/translations/th.ftl": "79ba3e2e5dd8ba020fce8a89eb610528f05de0947b236c4c2bb1228c612a8e74",
   "i18n/catalog/translations/zh-Hans.ftl": "559edf7f1faece31fcb317bb68526ab4e088011ada9b984bc880c62abd9632f8",
-  "i18n/compiler.json": "7d8278a0f4d2a9c7343a5d96e582c5b83e2dea3f248c6726ab1c22d75f2f05ee",
+  "i18n/compiler.json": "bd21c9a5be363e58de2854e0ce2ea96a306c7d5d09d9a8f774cdd2947b0367a5",
   "i18n/generated/cases.json": "2cbd38bcfac6fbe4891c3606042952a608249ec5bc4a8b33535b2e8c8f76d20e",
   "i18n/generated/esm/link-host/api.mjs": "4ade83bbfde4cf6833a135b05823fc4226571101c1a955cfb726ea576a66a569",
   "i18n/generated/esm/link-host/catalogs.mjs": "0fecf9542aa16a6653cfc9813c3ba48b7f9d567f4c998de2df281606cc807966",
