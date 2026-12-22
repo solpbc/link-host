@@ -12112,7 +12112,7 @@
       "folder": null,
       "inputs": {},
       "locale": "te",
-      "logical_expected": "Claude‌లోని బ్రౌజర్ solstone యాప్‌ను తెరవలేదు. ఈ లింక్‌ను కాపీ చేసి, మీరు సాధారణంగా వాడే బ్రౌజర్‌లో పేస్ట్ చేయండి.",
+      "logical_expected": "Claude‌లోని బ్రౌజర్ solstone యాప్‌ను తెరవలేకపోతోంది. ఈ లింక్‌ను కాపీ చేసి, మీరు సాధారణంగా వాడే బ్రౌజర్‌లో పేస్ట్ చేయండి.",
       "message_id": "link.journal.panebody",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"link.journal.panebody\", [])",
