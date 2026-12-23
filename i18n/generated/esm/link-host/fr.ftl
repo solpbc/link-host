@@ -34,13 +34,13 @@ m6c696e6b2e6a6f75726e616c2e626f6479 = ouvre cet endroit de ton journal avec l’
 
 m6c696e6b2e6a6f75726e616c2e636f70696564 = copié
 
-m6c696e6b2e6a6f75726e616c2e636f7079616761696e = copie le lien complet de ta conversation et rouvre-le.
+m6c696e6b2e6a6f75726e616c2e636f7079616761696e = copie le lien complet depuis ta discussion et rouvre-le.
 
 m6c696e6b2e6a6f75726e616c2e636f70796661696c6564 = impossible de copier ce lien. copie le lien complet depuis ta discussion dans ton navigateur habituel.
 
 m6c696e6b2e6a6f75726e616c2e636f70796c696e6b = copier le lien
 
-m6c696e6b2e6a6f75726e616c2e66616c6c6261636b626f6479 = copie le lien complet de ta conversation dans ton navigateur habituel, puis réessaie.
+m6c696e6b2e6a6f75726e616c2e66616c6c6261636b626f6479 = copie le lien complet depuis ta discussion, colle-le dans ton navigateur habituel, puis réessaie.
 
 m6c696e6b2e6a6f75726e616c2e66616c6c6261636b7469746c65 = l’app ne s’est pas ouverte ?
 
@@ -72,7 +72,7 @@ m6c696e6b2e6a6f75726e616c2e756e737570706f72746564626f6479 = ouvre ce lien sur un
 
 m6c696e6b2e706169722e636f6e6669726d6e6f7465 = si la configuration initiale te demande de confirmer la marque de ton journal, exécute { "solstone-linux confirm" } avant de relancer l’app.
 
-m6c696e6b2e706169722e646f6e7468617665746865736f6c73746f6e656170706f6e74686973 = l’app solstone manque sur cet ordinateur ?
+m6c696e6b2e706169722e646f6e7468617665746865736f6c73746f6e656170706f6e74686973 = tu n’as pas encore l’app solstone sur cet ordinateur ?
 
 m6c696e6b2e706169722e66696e69736870616972696e67676f736f6c73746f6e65617070 = terminer l’association · { "go.solstone.app" }
 
@@ -102,5 +102,5 @@ m6c696e6b2e706169722e746869736c696e6b776f726b736f6e6365616e646f6e6c79666f7261 = 
 
 m6c696e6b2e706169722e746869737061676573616464726573736973796f757270616972696e676c696e6b = l’adresse de cette page est ton lien d’association. copie-la depuis la barre d’adresse, ouvre l’app solstone sur cet ordinateur et colle-la là où l’app te demande le lien.
 
-m6c696e6b2e706169722e796f756f70656e65646170616972696e676c696e6b627574736f6c73746f6e656d6f62696c65 = tu as ouvert un lien d’association, mais l’app solstone manque. installe-la pour terminer.
+m6c696e6b2e706169722e796f756f70656e65646170616972696e676c696e6b627574736f6c73746f6e656d6f62696c65 = tu as ouvert un lien d’association, mais l’app solstone n’est pas encore installée. installe-la pour terminer.
 

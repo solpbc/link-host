@@ -6,7 +6,7 @@ m6c696e6b2e657874726f2e736f6c7062636f70656e736f757263657468697370616765636f6c6c6
 
 m6c696e6b2e657874726f2e746869736c696e6b77616b65737570657874726f6d6f62696c65746f73796e63 = dieser Link öffnet extro-mobile, um deine geteilte Datei zu synchronisieren.
 
-m6c696e6b2e6761726d696e2e626f6479 = die Sprachaufnahmen von deiner Uhr gelangen in die solstone-App auf deinem Telefon und von dort in dein Journal. installiere die solstone-App und öffne diesen Link dann noch einmal auf deiner Uhr.
+m6c696e6b2e6761726d696e2e626f6479 = die Sprachaufnahmen von deiner Uhr gelangen in die solstone-App auf deinem Telefon und von dort in dein Journal. installiere die solstone-App und öffne diesen Link dann noch einmal von deiner Uhr aus.
 
 m6c696e6b2e6761726d696e2e637461 = solstone-App für Android laden
 
@@ -18,7 +18,7 @@ m6c696e6b2e6761726d696e2e7469746c65 = Garmin-Uhr verbinden · { "go.solstone.app
 
 m6c696e6b2e686f73742e6f706572617465646279736f6c706263 = von sol pbc betrieben.
 
-m6c696e6b2e686f73742e746869736973736f6c70626373756e6976657273616c61707068616e646f6666 = Links an dieser Adresse öffnen sich in den Apps von sol pbc. Der Inhalt eines Links steht nach dem # in der Adresse. Dieser Teil erreicht den Server nie. quelloffen unter { "github.com/solpbc/link-host" }.
+m6c696e6b2e686f73742e746869736973736f6c70626373756e6976657273616c61707068616e646f6666 = Links an dieser Adresse öffnen sich in den Apps von sol pbc. der Inhalt eines Links steht nach dem # in der Adresse. dieser Teil erreicht diesen Server nie. quelloffen unter { "github.com/solpbc/link-host" }.
 
 m6c696e6b2e687474702e6d6574686f646e6f74616c6c6f776564 = Methode nicht erlaubt
 
@@ -62,7 +62,7 @@ m6c696e6b2e6a6f75726e616c2e6e6f6a73 = diese Seite braucht JavaScript, um deinen 
 
 m6c696e6b2e6a6f75726e616c2e6f70656e = in der solstone-App öffnen
 
-m6c696e6b2e6a6f75726e616c2e70616e65626f6479 = Claudes integrierter Browser kann die solstone-App nicht öffnen. Kopiere den Link und füge ihn in deinen üblichen Browser ein.
+m6c696e6b2e6a6f75726e616c2e70616e65626f6479 = Claudes integrierter Browser kann die solstone-App nicht öffnen. kopiere den Link und füge ihn in deinen üblichen Browser ein.
 
 m6c696e6b2e6a6f75726e616c2e706173746568696e74 = füge ihn jetzt in die Adresszeile deines üblichen Browsers ein.
 
@@ -100,7 +100,7 @@ m6c696e6b2e706169722e736f6c73746f6e65617070696e7374616c6c = solstone.app/install
 
 m6c696e6b2e706169722e746869736c696e6b776f726b736f6e6365616e646f6e6c79666f7261 = dieser Link funktioniert nur einmal und nur wenige Minuten, nachdem dein Journal ihn angezeigt hat.
 
-m6c696e6b2e706169722e746869737061676573616464726573736973796f757270616972696e676c696e6b = die Adresse dieser Seite ist dein Kopplungslink. Kopiere sie aus der Adresszeile, öffne die solstone-App auf diesem Computer und füge sie ein, wenn die App danach fragt.
+m6c696e6b2e706169722e746869737061676573616464726573736973796f757270616972696e676c696e6b = die Adresse dieser Seite ist dein Kopplungslink. kopiere sie aus der Adresszeile, öffne die solstone-App auf diesem Computer und füge sie ein, wenn die App danach fragt.
 
-m6c696e6b2e706169722e796f756f70656e65646170616972696e676c696e6b627574736f6c73746f6e656d6f62696c65 = du hast einen Kopplungslink geöffnet, aber die solstone-App ist noch nicht installiert. Installiere sie, um abzuschließen.
+m6c696e6b2e706169722e796f756f70656e65646170616972696e676c696e6b627574736f6c73746f6e656d6f62696c65 = du hast einen Kopplungslink geöffnet, aber die solstone-App ist noch nicht installiert. installiere sie, um abzuschließen.
 

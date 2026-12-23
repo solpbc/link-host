@@ -34,11 +34,11 @@ link.journal.body = ouvre cet endroit de ton journal avec l’app solstone.
 
 link.journal.copied = copié
 
-link.journal.copyagain = copie le lien complet de ta conversation et rouvre-le.
+link.journal.copyagain = copie le lien complet depuis ta discussion et rouvre-le.
 
 link.journal.copylink = copier le lien
 
-link.journal.fallbackbody = copie le lien complet de ta conversation dans ton navigateur habituel, puis réessaie.
+link.journal.fallbackbody = copie le lien complet depuis ta discussion, colle-le dans ton navigateur habituel, puis réessaie.
 
 link.journal.fallbacktitle = l’app ne s’est pas ouverte ?
 
@@ -64,7 +64,7 @@ link.journal.pastehint = colle-le maintenant dans la barre d’adresse de ton na
 
 link.journal.title = ouvrir ton journal
 
-link.pair.donthavethesolstoneapponthis = l’app solstone manque sur cet ordinateur ?
+link.pair.donthavethesolstoneapponthis = tu n’as pas encore l’app solstone sur cet ordinateur ?
 
 link.pair.finishpairinggosolstoneapp = terminer l’association · { $host }
 
@@ -94,7 +94,7 @@ link.pair.thislinkworksonceandonlyfora = ce lien ne fonctionne qu’une fois, pe
 
 link.pair.thispagesaddressisyourpairinglink = l’adresse de cette page est ton lien d’association. copie-la depuis la barre d’adresse, ouvre l’app solstone sur cet ordinateur et colle-la là où l’app te demande le lien.
 
-link.pair.youopenedapairinglinkbutsolstonemobile = tu as ouvert un lien d’association, mais l’app solstone manque. installe-la pour terminer.
+link.pair.youopenedapairinglinkbutsolstonemobile = tu as ouvert un lien d’association, mais l’app solstone n’est pas encore installée. installe-la pour terminer.
 
 link.pair.confirmnote = si la configuration initiale te demande de confirmer la marque de ton journal, exécute { $confirm } avant de relancer l’app.
 

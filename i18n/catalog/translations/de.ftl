@@ -6,7 +6,7 @@ link.extro.solpbcopensourcethispagecollectsnothing = sol pbc · quelloffen · ke
 
 link.extro.thislinkwakesupextromobiletosync = dieser Link öffnet extro-mobile, um deine geteilte Datei zu synchronisieren.
 
-link.garmin.body = die Sprachaufnahmen von deiner Uhr gelangen in die solstone-App auf deinem Telefon und von dort in dein Journal. installiere die solstone-App und öffne diesen Link dann noch einmal auf deiner Uhr.
+link.garmin.body = die Sprachaufnahmen von deiner Uhr gelangen in die solstone-App auf deinem Telefon und von dort in dein Journal. installiere die solstone-App und öffne diesen Link dann noch einmal von deiner Uhr aus.
 
 link.garmin.cta = solstone-App für Android laden
 
@@ -18,7 +18,7 @@ link.garmin.title = Garmin-Uhr verbinden · { $host }
 
 link.host.operatedbysolpbc = von sol pbc betrieben.
 
-link.host.thisissolpbcsuniversalapphandoff = Links an dieser Adresse öffnen sich in den Apps von sol pbc. Der Inhalt eines Links steht nach dem # in der Adresse. Dieser Teil erreicht den Server nie. quelloffen unter { $repo }.
+link.host.thisissolpbcsuniversalapphandoff = Links an dieser Adresse öffnen sich in den Apps von sol pbc. der Inhalt eines Links steht nach dem # in der Adresse. dieser Teil erreicht diesen Server nie. quelloffen unter { $repo }.
 
 link.http.methodnotallowed = Methode nicht erlaubt
 
@@ -58,7 +58,7 @@ link.journal.missing = Link unvollständig
 
 link.journal.open = in der solstone-App öffnen
 
-link.journal.panebody = Claudes integrierter Browser kann die solstone-App nicht öffnen. Kopiere den Link und füge ihn in deinen üblichen Browser ein.
+link.journal.panebody = Claudes integrierter Browser kann die solstone-App nicht öffnen. kopiere den Link und füge ihn in deinen üblichen Browser ein.
 
 link.journal.pastehint = füge ihn jetzt in die Adresszeile deines üblichen Browsers ein.
 
@@ -92,9 +92,9 @@ link.pair.solstoneappinstall = solstone.app/install
 
 link.pair.thislinkworksonceandonlyfora = dieser Link funktioniert nur einmal und nur wenige Minuten, nachdem dein Journal ihn angezeigt hat.
 
-link.pair.thispagesaddressisyourpairinglink = die Adresse dieser Seite ist dein Kopplungslink. Kopiere sie aus der Adresszeile, öffne die solstone-App auf diesem Computer und füge sie ein, wenn die App danach fragt.
+link.pair.thispagesaddressisyourpairinglink = die Adresse dieser Seite ist dein Kopplungslink. kopiere sie aus der Adresszeile, öffne die solstone-App auf diesem Computer und füge sie ein, wenn die App danach fragt.
 
-link.pair.youopenedapairinglinkbutsolstonemobile = du hast einen Kopplungslink geöffnet, aber die solstone-App ist noch nicht installiert. Installiere sie, um abzuschließen.
+link.pair.youopenedapairinglinkbutsolstonemobile = du hast einen Kopplungslink geöffnet, aber die solstone-App ist noch nicht installiert. installiere sie, um abzuschließen.
 
 link.pair.confirmnote = wenn die Ersteinrichtung dich auffordert, die mark deines Journals zu bestätigen, führe { $confirm } aus, bevor du die App wieder startest.
 
