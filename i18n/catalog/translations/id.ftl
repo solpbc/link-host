@@ -82,7 +82,7 @@ link.pair.getsolstoneforandroid = dapatkan aplikasi solstone untuk Android
 
 link.pair.getsolstoneforiphone = dapatkan aplikasi solstone untuk iPhone
 
-link.pair.onlinuxyoucanalsosaveitas = di Linux, Anda juga dapat menyimpan tautan sebagai { $filename } lalu jalankan:
+link.pair.onlinuxyoucanalsosaveitas = di Linux, Anda juga dapat menyimpan tautan sebagai { $filename } lalu menjalankan:
 
 link.pair.openinthesolstoneapp = buka di aplikasi solstone
 
@@ -90,7 +90,7 @@ link.pair.orpasteitinyourself = atau tempel sendiri:
 
 link.pair.pairadevicegosolstoneapp = pasangkan perangkat · { $host }
 
-link.pair.pairingaphoneinstead = ingin memasangkan ponsel?
+link.pair.pairingaphoneinstead = ingin memasangkan ponsel saja?
 
 link.pair.pairthiscomputerwithyourjournal = pasangkan komputer ini dengan jurnal Anda.
 
@@ -102,4 +102,4 @@ link.pair.thislinkworksonceandonlyfora = tautan ini berlaku satu kali, dan hanya
 
 link.pair.thispagesaddressisyourpairinglink = alamat halaman ini adalah tautan pemasangan Anda. salin dari bilah alamat, buka aplikasi solstone di komputer ini, lalu tempel di tempat yang memintanya.
 
-link.pair.youopenedapairinglinkbutsolstonemobile = Anda membuka tautan pemasangan, tetapi aplikasi solstone belum terinstal. instal terlebih dahulu untuk menyelesaikan.
+link.pair.youopenedapairinglinkbutsolstonemobile = Anda membuka tautan pemasangan, tetapi aplikasi solstone belum terinstal. instal terlebih dahulu untuk menyelesaikannya.
