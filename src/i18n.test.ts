@@ -77,8 +77,11 @@ describe("resolveLocale", () => {
 		]) {
 			expect(resolveLocale(header, ALL_TEN), header).toBe(expected);
 		}
-		expect(resolveLocale("pt-PT", ["en-US", "pt-BR"])).toBe("en-US");
-		expect(resolveLocale("pt", ["en-US", "pt-BR"])).toBe("en-US");
+		for (const header of ["pt", "pt-BR", "pt-PT", "pt-AO", "pt-PT,en;q=0.8"]) {
+			expect(resolveLocale(header, ["en-US", "pt-BR"]), header).toBe("pt-BR");
+			expect(resolveLocale(header), header).toBe("pt-BR");
+		}
+		expect(resolveLocale("pt-Cyrl", ["en-US", "pt-BR"])).toBe("en-US");
 	});
 
 	it("matches the shared generated negotiator on strict RFC 9110 and CLDR edge cases", () => {
