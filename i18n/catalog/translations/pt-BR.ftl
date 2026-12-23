@@ -6,7 +6,7 @@ link.extro.solpbcopensourcethispagecollectsnothing = sol pbc · open source · s
 
 link.extro.thislinkwakesupextromobiletosync = este link abre o extro-mobile para sincronizar um arquivo que você compartilhou.
 
-link.garmin.body = o áudio da voz no seu relógio vai para o app solstone no seu celular e, de lá, para o seu diário. instale o app solstone e depois abra este link de novo no relógio.
+link.garmin.body = o áudio de voz do seu relógio vai para o app solstone no seu celular e, de lá, para o seu diário. instale o app solstone e depois abra este link de novo no relógio.
 
 link.garmin.cta = baixar o app solstone para android
 
@@ -86,7 +86,7 @@ link.pair.onlinuxyoucanalsosaveitas = no linux, você também pode salvar o link
 
 link.pair.openinthesolstoneapp = abrir no app solstone
 
-link.pair.orpasteitinyourself = ou cole por conta própria:
+link.pair.orpasteitinyourself = ou cole manualmente:
 
 link.pair.pairadevicegosolstoneapp = parear um dispositivo · { $host }
 
