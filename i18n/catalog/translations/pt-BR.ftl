@@ -38,7 +38,7 @@ link.journal.copyagain = copie o link completo da sua conversa e abra de novo.
 
 link.journal.copyfailed = não foi possível copiar este link. copie o link completo da sua conversa para o seu navegador de sempre.
 
-link.journal.copylink = copiar o link
+link.journal.copylink = copiar link
 
 link.journal.fallbackbody = copie o link completo da sua conversa para o seu navegador de sempre e tente novamente.
 
