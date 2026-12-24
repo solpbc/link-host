@@ -8,9 +8,9 @@ link.extro.thislinkwakesupextromobiletosync = tautan ini membuka extro-mobile un
 
 link.garmin.body = audio suara dari jam tangan Anda berpindah ke aplikasi solstone di ponsel Anda, dan dari sana ke jurnal Anda. instal aplikasi solstone, lalu buka tautan ini lagi dari jam tangan Anda.
 
-link.garmin.cta = dapatkan aplikasi solstone untuk Android
+link.garmin.cta = dapatkan aplikasi solstone untuk android
 
-link.garmin.cta.iphone = dapatkan aplikasi solstone untuk iPhone
+link.garmin.cta.iphone = dapatkan aplikasi solstone untuk iphone
 
 link.garmin.heading = hubungkan jam tangan Garmin Anda.
 
@@ -34,7 +34,7 @@ link.journal.body = buka tempat ini di jurnal Anda dengan aplikasi solstone.
 
 link.journal.copied = disalin
 
-link.journal.copyagain = salin tautan lengkap dari obrolan lalu buka lagi.
+link.journal.copyagain = salin tautan lengkap dari obrolan Anda dan buka lagi.
 
 link.journal.copyfailed = tidak dapat menyalin tautan ini. salin tautan lengkap dari obrolan ke browser biasa Anda.
 
@@ -78,11 +78,11 @@ link.pair.finishpairinggosolstoneapp = selesaikan pemasangan · { $host }
 
 link.pair.finishpairingyourphonewithyourjournal = selesaikan pemasangan ponsel Anda dengan jurnal Anda.
 
-link.pair.getsolstoneforandroid = dapatkan aplikasi solstone untuk Android
+link.pair.getsolstoneforandroid = dapatkan aplikasi solstone untuk android
 
-link.pair.getsolstoneforiphone = dapatkan aplikasi solstone untuk iPhone
+link.pair.getsolstoneforiphone = dapatkan aplikasi solstone untuk iphone
 
-link.pair.onlinuxyoucanalsosaveitas = di Linux, Anda juga dapat menyimpan tautan sebagai { $filename } lalu menjalankan:
+link.pair.onlinuxyoucanalsosaveitas = di linux, Anda juga dapat menyimpan tautan sebagai { $filename } lalu menjalankan:
 
 link.pair.openinthesolstoneapp = buka di aplikasi solstone
 
