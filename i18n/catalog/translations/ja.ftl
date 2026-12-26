@@ -6,7 +6,7 @@ link.extro.solpbcopensourcethispagecollectsnothing = sol pbc · オープンソ�
 
 link.extro.thislinkwakesupextromobiletosync = このリンクは、共有したファイルを同期するためにextro-mobileを起動します。
 
-link.garmin.body = スマートウォッチの声の音声は、スマートフォンのsolstoneアプリに移り、そこからジャーナルに入ります。solstoneアプリをインストールしてから、スマートウォッチでこのリンクをもう一度開いてください。
+link.garmin.body = スマートウォッチからの音声は、スマートフォンのsolstoneアプリに移り、そこからジャーナルに入ります。solstoneアプリをインストールしてから、スマートウォッチからこのリンクをもう一度開いてください。
 
 link.garmin.cta = android用のsolstoneアプリを入手
 
@@ -90,7 +90,7 @@ link.pair.orpasteitinyourself = または、自分で貼り付けてください
 
 link.pair.pairadevicegosolstoneapp = デバイスをペアリング · { $host }
 
-link.pair.pairingaphoneinstead = スマートフォンをペアリングしますか？
+link.pair.pairingaphoneinstead = 代わりにスマートフォンをペアリングしますか？
 
 link.pair.pairthiscomputerwithyourjournal = このコンピューターをジャーナルとペアリングしてください。
 
