@@ -85,6 +85,15 @@ describe("resolveLocale", () => {
 			expect(resolveLocale(header), header).toBe("id");
 		}
 		expect(resolveLocale("ms-MY")).toBe("en-US");
+		for (const header of ["ja", "ja-JP", "ja-Jpan-JP", "vi-VN,ja;q=0.8"]) {
+			expect(resolveLocale(header), header).toBe("ja");
+		}
+		expect(resolveLocale("ja-Latn")).toBe("en-US");
+		for (const header of ["ko", "ko-KR", "ko-Kore-KR", "vi-VN,ko;q=0.8"]) {
+			expect(resolveLocale(header), header).toBe("ko");
+		}
+		expect(resolveLocale("ko-Latn")).toBe("en-US");
+		expect(resolveLocale("vi-VN")).toBe("en-US");
 		expect(resolveLocale("pt-Cyrl", ["en-US", "pt-BR"])).toBe("en-US");
 	});
 
