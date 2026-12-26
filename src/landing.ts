@@ -184,6 +184,8 @@ function page(title: string, body: string, locale: string): string {
 			}
 		}
 		* { box-sizing: border-box; }
+		/* Korean is written with spaces, so a line ends at one and never inside a word. */
+		html:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
 		[hidden] { display: none !important; }
 		#open-app-block .note { margin-top: 0.75rem; }
 		html, body { margin: 0; padding: 0; }

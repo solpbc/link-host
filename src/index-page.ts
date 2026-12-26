@@ -44,6 +44,8 @@ export function renderIndex(host: string, locale: string = SOURCE_LOCALE): strin
 			}
 		}
 		* { box-sizing: border-box; }
+		/* Korean is written with spaces, so a line ends at one and never inside a word. */
+		html:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
 		html, body { margin: 0; padding: 0; }
 		body {
 			background: var(--bg);

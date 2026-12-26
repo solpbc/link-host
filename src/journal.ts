@@ -61,6 +61,7 @@ export function renderJournal(userAgent: string, locale: string = SOURCE_LOCALE)
 <title>${t("link.journal.title", locale)}</title>
 <style>${JOURNAL_TOKENS}
 *{box-sizing:border-box}[hidden]{display:none!important}
+html:lang(ko){word-break:keep-all;overflow-wrap:break-word}
 body{margin:0;background:var(--cream-bright);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.55}
 .stage{min-height:100dvh;padding:clamp(40px,9vh,100px) 24px 32px;display:flex;flex-direction:column;align-items:center}
 main,footer{width:100%;max-width:448px}

@@ -19,6 +19,8 @@ export function renderExtroSync(locale: string = SOURCE_LOCALE): string {
 			:root { --bg: #1a1a1a; --fg: #fbfaf6; --muted: #a0a0a0; }
 		}
 		* { box-sizing: border-box; }
+		/* Korean is written with spaces, so a line ends at one and never inside a word. */
+		html:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
 		html, body { margin: 0; padding: 0; }
 		body {
 			background: var(--bg);
