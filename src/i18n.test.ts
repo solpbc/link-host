@@ -81,6 +81,10 @@ describe("resolveLocale", () => {
 			expect(resolveLocale(header, ["en-US", "pt-BR"]), header).toBe("pt-BR");
 			expect(resolveLocale(header), header).toBe("pt-BR");
 		}
+		for (const header of ["id", "id-ID", "in", "in-ID", "ms-MY,id;q=0.8"]) {
+			expect(resolveLocale(header), header).toBe("id");
+		}
+		expect(resolveLocale("ms-MY")).toBe("en-US");
 		expect(resolveLocale("pt-Cyrl", ["en-US", "pt-BR"])).toBe("en-US");
 	});
 
