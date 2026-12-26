@@ -34,7 +34,7 @@ link.journal.body = solstone 앱으로 내 저널의 이 위치를 여세요.
 
 link.journal.copied = 복사됨
 
-link.journal.copyagain = 채팅에서 전체 링크를 복사해 다시 여세요.
+link.journal.copyagain = 채팅에서 전체 링크를 복사한 다음 다시 여세요.
 
 link.journal.copyfailed = 이 링크를 복사하지 못했습니다. 채팅에서 전체 링크를 복사해 평소 쓰는 브라우저에 붙여넣으세요.
 
