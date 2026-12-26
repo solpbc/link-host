@@ -26,7 +26,7 @@ link.http.notfound = 찾을 수 없음
 
 link.journal.applebadge = App Store에서 다운로드
 
-link.journal.attribution = Apple 및 Apple 로고는 Apple Inc.의 상표입니다. App Store는 Apple Inc.의 서비스 표장입니다. Google Play 및 Google Play 로고는 Google LLC의 상표입니다.
+link.journal.attribution = Apple 및 Apple 로고는 Apple Inc.의 상표입니다. App Store는 Apple Inc.의 서비스 상표입니다. Google Play 및 Google Play 로고는 Google LLC의 상표입니다.
 
 link.journal.autoopen = 다음부터 이 브라우저에서 자동으로 열기
 
