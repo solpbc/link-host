@@ -93,6 +93,10 @@ describe("resolveLocale", () => {
 			expect(resolveLocale(header), header).toBe("ko");
 		}
 		expect(resolveLocale("ko-Latn")).toBe("en-US");
+		for (const header of ["mr", "mr-IN", "mr-Deva-IN", "vi-VN,mr;q=0.8"]) {
+			expect(resolveLocale(header), header).toBe("mr");
+		}
+		expect(resolveLocale("mr-Latn")).toBe("en-US");
 		expect(resolveLocale("vi-VN")).toBe("en-US");
 		expect(resolveLocale("pt-Cyrl", ["en-US", "pt-BR"])).toBe("en-US");
 	});
