@@ -18,7 +18,7 @@ link.garmin.title = kết nối đồng hồ Garmin của bạn · { $host }
 
 link.host.operatedbysolpbc = do sol pbc vận hành.
 
-link.host.thisissolpbcsuniversalapphandoff = liên kết tại địa chỉ này mở trong các ứng dụng của sol pbc. phần dữ liệu nằm sau dấu # trong địa chỉ không bao giờ tới máy chủ này. mã nguồn mở tại { $repo }.
+link.host.thisissolpbcsuniversalapphandoff = liên kết tại địa chỉ này mở trong các ứng dụng của sol pbc. những gì một liên kết mang theo nằm sau dấu # trong địa chỉ, và phần đó không bao giờ tới máy chủ này. mã nguồn mở tại { $repo }.
 
 link.http.methodnotallowed = phương thức không được phép
 
